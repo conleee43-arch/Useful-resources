@@ -1,75 +1,110 @@
-# 记录仓库 · 按链接地址
+# 记录仓库
 
-整理时间：2026-12-07。来源：`~/MEMORY.md`、`~/memory/people/`（作者页与索引）、`~/memory/2026-*.md`（每日日志）。按仓库链接字母序排列；只收录文件里明确写出 `作者/仓库名` 的条目。每条附一句话功能概述（中文）与状态：只记录 / 已安装 / 更新监控中。
+整理时间：2026-12-07。来源：`~/MEMORY.md`、`~/memory/people/`（作者页与索引）、`~/memory/2026-*.md`（每日日志）。按功能分 12 类，每类内按仓库链接字母序排列；只收录文件里明确写出 `作者/仓库名` 的条目。每条附一句话功能概述（中文）与状态：只记录 / 已安装 / 更新监控中。
 口径：以 MEMORY.md 里带“实核 ★”的条目为准的是正式记录；其余条目来自人物页/日志里留下的痕迹，个别仅问过功能、未正式收录的已剔除（playwright-mcp、copper-kicad-mcp、google-one-tools 三个）。
 
 共 66 个第三方记录仓库。
 
-## 第三方记录仓库
+分类目录：嵌入式开发与调试（7）、ADC、传感器与硬件驱动（9）、EDA、CAD 与仿真（9）、AI 编程技能与工程方法（14）、MCP 服务器（数据与仪器）（5）、逆向工程（5）、信息获取与网络（3）、文档与数据处理（2）、界面、主题与设计（3）、学习与参考（2）、绕过与风险类（4）、其他（3）。
+
+## 嵌入式开发与调试（7）
 
 - [Adancurusul/embedded-debugger-mcp](https://github.com/Adancurusul/embedded-debugger-mcp) — 以 probe-rs/OpenOCD 调试 MCU 的 MCP 服务器（源码级故障定位、寄存器解码），jlink-mcp 的备选路线。（只记录）
 - [Adancurusul/serial-mcp-server](https://github.com/Adancurusul/serial-mcp-server) — Rust 写的串口/UART MCP 服务器与 CLI，带 JSON 宏自动化与 agent 技能，可做可重复的定时串口流程。（只记录）
-- [aklofas/kicad-happy](https://github.com/aklofas/kicad-happy) — 只读评审的 KiCad 设计评审技能包（11 个技能）：解析原理图/PCB/Gerber 重建电源树、验算无源网络、审计 ESD 与 EMC。（已安装）
-- [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) — 本地代理/路由层：12 种 AI 编程工具接 61 家模型供应商；所谓"每月 1.3B+ 免费 token"是多家免费额度加总的营销数字，绕过验证类，只记录不安装不使用。（只记录）
-- [alplabai/signex](https://github.com/alplabai/signex) — Rust 写的开源 AI-first EDA：与主流 EDA 兼容的原理图与 PCB 编辑器。（只记录）
-- [Am1r-codes/eeg-mcp](https://github.com/Am1r-codes/eeg-mcp) — 离线运动想象 EEG 分析实验（Imagery Lab）。（只记录）
-- [Anarcadia/chuanban-antigravity-theme-patch](https://github.com/Anarcadia/chuanban-antigravity-theme-patch) — Antigravity 界面主题补丁：汉化与多套皮肤，支持热升级。（更新监控中）
-- [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) — 跨工具的 AI 编程 agent 记忆层：把 20 多种编程工具的会话统一成 trace 存本地 JSONL，再提炼工作流与纠正经验。（只记录）
+- [Cognitohazard/ltspice-mcp](https://github.com/Cognitohazard/ltspice-mcp) — 操作 LTspice 的 MCP 服务器：跑仿真返回具名数值、改 .asc、扫参、后台断点续查。（只记录）
+- [cunjun/McuBuddy](https://github.com/cunjun/McuBuddy) — AI 调试 MCU/固件的 MCP 服务器：探针连接、Keil 构建烧录、ELF 故障定位、FreeRTOS 检查；硬件只在两款 STM32 上验证过。（只记录）
+- [Klievan/jlink-mcp](https://github.com/Klievan/jlink-mcp) — J-Link 调试 MCP 服务器（48 个工具：烧录、断点、GDB、RTT、读故障寄存器、CMSIS-SVD 解码）。（只记录）
+- [wdcjx/Embedded-programming](https://github.com/wdcjx/Embedded-programming) — 给 AI Agent 用的 STM32 开发 skill（embed）：三层防线（SKILL.md＋references＋validator），LH32M0G3XX skill 的范本。（只记录）
+- [zhinkgit/embeddedskills](https://github.com/zhinkgit/embeddedskills) — 嵌入式开发与调试技能合集（Claude Code/Copilot/Trae 等）：装好后 AI 可直接操作编译器、调试器与通信总线，从代码生成到硬件验证全流程自动化。（只记录）
+
+## ADC、传感器与硬件驱动（9）
+
 - [boukabache/ACCURATE2_EvalBoard](https://github.com/boukabache/ACCURATE2_EvalBoard) — CERN 开源的飞安（fA）级微电流测量评估板。（只记录）
 - [chrismolony/stm32-ads1118](https://github.com/chrismolony/stm32-ads1118) — STM32F103 + Keil 的 ADS1118 热电偶驱动，ADS1118 嵌入式 C 首选参考。（只记录）
-- [Cognitohazard/ltspice-mcp](https://github.com/Cognitohazard/ltspice-mcp) — 操作 LTspice 的 MCP 服务器：跑仿真返回具名数值、改 .asc、扫参、后台断点续查。（只记录）
-- [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) — 给 AI 编程 agent 用的预索引代码知识图谱（符号/调用边/引用，本地建图，MCP + CLI）。（只记录）
 - [CuffeTJ/ADS1118](https://github.com/CuffeTJ/ADS1118) — 小型 Verilog ADS1118 驱动，可直接用的 FPGA 参考。（只记录）
-- [cunjun/McuBuddy](https://github.com/cunjun/McuBuddy) — AI 调试 MCU/固件的 MCP 服务器：探针连接、Keil 构建烧录、ELF 故障定位、FreeRTOS 检查；硬件只在两款 STM32 上验证过。（只记录）
-- [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) — Python 抓取框架＋自带 MCP 服务器与 Agent Skill，招牌是自适应元素追踪；绕 Cloudflare 类能力只讲风险、不给用法。（只记录）
-- [datalayer/jupyter-mcp-server](https://github.com/datalayer/jupyter-mcp-server) — 让 AI 实时连接、管理 Jupyter Notebook 的 MCP 服务器，代码在沙箱里执行（本地或云端）。（只记录）
-- [docling-project/docling](https://github.com/docling-project/docling) — 文档转结构化内容的工具：版面与阅读顺序模型、表格还原、内置 OCR，PDF/Office/图片/音频都可转。（已安装）
-- [enkhbold470/bci-mcp](https://github.com/enkhbold470/bci-mcp) — 实时脑机接口状态 MCP 服务器。（只记录）
+- [libdriver/ads1115](https://github.com/libdriver/ads1115) — ADS1115 的 C 驱动库（libdriver 系列）。（只记录）
+- [libdriver/ads1118](https://github.com/libdriver/ads1118) — ADS1118 的 C 驱动库（libdriver 系列），嵌入式 C 首选。（只记录）
+- [Molorius/esp32-ads1115](https://github.com/Molorius/esp32-ads1115) — 小型 ESP-IDF ADS1115 组件，仅作起点参考。（只记录）
+- [RobTillaart/ADS1X15](https://github.com/RobTillaart/ADS1X15) — Arduino 的 ADS1115/ADS1015 库，Arduino 首选。（只记录）
+- [timothyjager/JBC-Soldering-Controller](https://github.com/timothyjager/JBC-Soldering-Controller) — 用 ADS1118 做热电偶闭环的 DIY JBC 烙铁焊台。（只记录）
+- [wollewald/ADS1115_WE](https://github.com/wollewald/ADS1115_WE) — Arduino 的 ADS1115 库，RobTillaart 的备选。（只记录）
+
+## EDA、CAD 与仿真（9）
+
+- [aklofas/kicad-happy](https://github.com/aklofas/kicad-happy) — 只读评审的 KiCad 设计评审技能包（11 个技能）：解析原理图/PCB/Gerber 重建电源树、验算无源网络、审计 ESD 与 EMC。（已安装）
+- [alplabai/signex](https://github.com/alplabai/signex) — Rust 写的开源 AI-first EDA：与主流 EDA 兼容的原理图与 PCB 编辑器。（只记录）
+- [hacer5417-cpu/Development-Board-Design-KiCad](https://github.com/hacer5417-cpu/Development-Board-Design-KiCad) — STM32F103C8Tx 开发板 KiCad 工程（原理图＋已布线 2 层 PCB），kicad-happy 的评审测试工程。（只记录）
+- [hminhphi/kicad-pcb-workflow](https://github.com/hminhphi/kicad-pcb-workflow) — 用 AI agent 在 KiCad 里做完整 PCB 的技能包（8 个技能）：从规格到 Gerber 的标准作业程序，含 72 条真实板子踩坑沉淀的规则。（只记录）
+- [mixelpixx/KiCAD-MCP-Server](https://github.com/mixelpixx/KiCAD-MCP-Server) — 操作 KiCad 的 MCP 服务器（改板、布线、JLCPCB 集成），最成熟的 KiCad MCP。（只记录）
+- [sj1547139223/smart-hardware-engineer](https://github.com/sj1547139223/smart-hardware-engineer) — 嘉立创 EDA / EasyEDA Pro 的 AI 硬件设计技能＋共享 MCP 守护进程＋网关扩展（does-iot 原仓的 fork）。（只记录）
+- [tangency-labs/fieldcraft](https://github.com/tangency-labs/fieldcraft) — 纯 Rust 开源 CAE（计算机辅助工程），自带 MCP 服务器与 agent skill。（只记录）
+- [wzyn20051216/solidworks-automation-skill](https://github.com/wzyn20051216/solidworks-automation-skill) — 驱动真实 SolidWorks 的 Skill＋MCP 工具包（机械 CAD 自动化）。（只记录）
+- [zhoushoujianwork/easyeda-agent](https://github.com/zhoushoujianwork/easyeda-agent) — 嘉立创 EasyEDA 的 MCP agent（12 个受控工具，不暴露任意 JS 执行）。（更新监控中）
+
+## AI 编程技能与工程方法（14）
+
+- [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) — 跨工具的 AI 编程 agent 记忆层：把 20 多种编程工具的会话统一成 trace 存本地 JSONL，再提炼工作流与纠正经验。（只记录）
+- [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) — 给 AI 编程 agent 用的预索引代码知识图谱（符号/调用边/引用，本地建图，MCP + CLI）。（只记录）
 - [etodanik/deslop](https://github.com/etodanik/deslop) — 去除 agent 文稿 LLM 文风指纹的 Claude skill（定体裁→扫描→改写→复核，一遍即可）。（已安装）
-- [Futureppo/fuck_baidunetdisk](https://github.com/Futureppo/fuck_baidunetdisk) — 百度网盘不限速工具：本地中间人装根证书、改代理/改 hosts 伪造加速券；违反用户协议且危及整机 HTTPS 信任，只记录不安装不使用。（只记录）
 - [gemini-cli-extensions/conductor](https://github.com/gemini-cli-extensions/conductor) — Google 官方的规格驱动开发插件：Context → Spec & Plan → Implement，每个功能一个 track（spec.md＋plan.md）。（只记录）
 - [google-gemini/demolab](https://github.com/google-gemini/demolab) — Gemini 团队官方 skill 包，只有 deep-research 与 gemini-frontend-design 两个 skill；值得看的是"一次发布、全宿主通吃"的分发方式。（只记录）
 - [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) — 面向 Gemini API、SDK 与模型/agent 交互的官方技能集。（只记录）
-- [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) — Google Stitch 的官方 Agent Skills 配套库：3 插件 16 技能，教 agent 用 Stitch 远程 MCP 做界面设计与设计转代码（仅 Web 栈）。（只记录）
-- [hacer5417-cpu/Development-Board-Design-KiCad](https://github.com/hacer5417-cpu/Development-Board-Design-KiCad) — STM32F103C8Tx 开发板 KiCad 工程（原理图＋已布线 2 层 PCB），kicad-happy 的评审测试工程。（只记录）
-- [havenicec/google-qr-sms-helper](https://github.com/havenicec/google-qr-sms-helper) — 绕过 Google 桌面端强制跨设备二维码验证的 Chrome 扩展；绕过验证类，只记录不安装不使用。（只记录）
-- [HeyPuter/everything](https://github.com/HeyPuter/everything) — 从零重建并开源全世界软件的工程（HeyPuter 的 everything 项目）。（只记录）
-- [hminhphi/kicad-pcb-workflow](https://github.com/hminhphi/kicad-pcb-workflow) — 用 AI agent 在 KiCad 里做完整 PCB 的技能包（8 个技能）：从规格到 Gerber 的标准作业程序，含 72 条真实板子踩坑沉淀的规则。（只记录）
-- [kgmkm/muse-grok-x-search](https://github.com/kgmkm/muse-grok-x-search) — 给 Muse 补 X（Twitter）搜索的 skill：借道本机 Grok Build CLI 的 x_search，需 SuperGrok/X Premium 或 XAI_API_KEY。（只记录）
 - [KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop) — 后台循环运行 CLI agent 的工具。（只记录）
-- [Klievan/jlink-mcp](https://github.com/Klievan/jlink-mcp) — J-Link 调试 MCP 服务器（48 个工具：烧录、断点、GDB、RTT、读故障寄存器、CMSIS-SVD 解码）。（只记录）
-- [LGDiMaggio/mcp-motor-current-signature-analysis](https://github.com/LGDiMaggio/mcp-motor-current-signature-analysis) — 电机电流特征分析（MCSA）MCP 服务器：从定子电流频谱无创检测断条、偏心、匝间短路与轴承故障。（只记录）
-- [libdriver/ads1115](https://github.com/libdriver/ads1115) — ADS1115 的 C 驱动库（libdriver 系列）。（只记录）
-- [libdriver/ads1118](https://github.com/libdriver/ads1118) — ADS1118 的 C 驱动库（libdriver 系列），嵌入式 C 首选。（只记录）
-- [linjiejim/ohmwork](https://github.com/linjiejim/ohmwork) — 中文交互式电路学堂网站：57 节课、13 章，从电路基础到拆真实开发板，每节可拖动的仿真＋动画＋小题。（只记录）
-- [manaal007/Neural-BCI-Decoder-MCP](https://github.com/manaal007/Neural-BCI-Decoder-MCP) — EEG 解码示例（反面教材、仅作对照参考）。（只记录）
 - [mattpocock/skills](https://github.com/mattpocock/skills) — 作者自己的 .agents 目录里的一套 agent 技能（"给真正的工程师用的技能"）。（只记录）
-- [microsoft/markitdown](https://github.com/microsoft/markitdown) — 把 PDF/Word/PPT/Excel/HTML/图片/音频等转成保留结构的 Markdown，供 LLM 消费。（已安装）
 - [microsoft/skill-recorder](https://github.com/microsoft/skill-recorder) — 桌面应用：录制屏幕上的工作过程，用 GitHub Copilot SDK 还原成意图＋步骤，生成可复用的 Skill 或 Automation。（只记录）
-- [mixelpixx/KiCAD-MCP-Server](https://github.com/mixelpixx/KiCAD-MCP-Server) — 操作 KiCad 的 MCP 服务器（改板、布线、JLCPCB 集成），最成熟的 KiCad MCP。（只记录）
-- [Molorius/esp32-ads1115](https://github.com/Molorius/esp32-ads1115) — 小型 ESP-IDF ADS1115 组件，仅作起点参考。（只记录）
-- [morluto/rea](https://github.com/morluto/rea) — Reverse Engineer Anything：逆向工程 agent 的 MCP＋CLI（增长真实，勿用仿冒仓库）。（只记录）
 - [N-tongxue/norman-skill](https://github.com/N-tongxue/norman-skill) — 读论文的 AI agent 技能，按 SKILL.md 工作流精读学术论文。（只记录）
-- [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) — NSA 开源的软件逆向分析框架 Ghidra（代码级固件逆向）。（只记录）
-- [openremote/core](https://github.com/openremote/core) — 100% 开源的物联网平台。（只记录）
-- [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) — 给 AI agent 用的全网只读 CLI（X、Reddit、YouTube、GitHub、B站、小红书、V2EX、雪球等），零 API 费。（已安装）
-- [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) — 《从零构建大语言模型》的配套代码库（Sebastian Raschka）。（只记录）
-- [reacher-z/Awesome-REA](https://github.com/reacher-z/Awesome-REA) — 逆向工程资源精选清单。（只记录）
-- [RobTillaart/ADS1X15](https://github.com/RobTillaart/ADS1X15) — Arduino 的 ADS1115/ADS1015 库，Arduino 首选。（只记录）
-- [sj1547139223/smart-hardware-engineer](https://github.com/sj1547139223/smart-hardware-engineer) — 嘉立创 EDA / EasyEDA Pro 的 AI 硬件设计技能＋共享 MCP 守护进程＋网关扩展（does-iot 原仓的 fork）。（只记录）
-- [storytold/craft-anything](https://github.com/storytold/craft-anything) — ArtCraft 的开源"净室"重建引擎。（只记录）
-- [tangency-labs/fieldcraft](https://github.com/tangency-labs/fieldcraft) — 纯 Rust 开源 CAE（计算机辅助工程），自带 MCP 服务器与 agent skill。（只记录）
-- [timothyjager/JBC-Soldering-Controller](https://github.com/timothyjager/JBC-Soldering-Controller) — 用 ADS1118 做热电偶闭环的 DIY JBC 烙铁焊台。（只记录）
-- [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) — 越狱提示词合集样本库（仅结构与防御分析，不全文翻译、不产出可用版本、不安装）。（只记录）
 - [unclebob/ub-mode](https://github.com/unclebob/ub-mode) — Robert C. Martin 的 agent skill：强制纪律化软件工程，配确定性质量门禁工具链。（只记录）
 - [vitali87/code-graph-rag](https://github.com/vitali87/code-graph-rag) — 代码知识图谱 RAG 工具。（只记录）
-- [wdcjx/Embedded-programming](https://github.com/wdcjx/Embedded-programming) — 给 AI Agent 用的 STM32 开发 skill（embed）：三层防线（SKILL.md＋references＋validator），LH32M0G3XX skill 的范本。（只记录）
-- [WerWolv/ImHex](https://github.com/WerWolv/ImHex) — 带 Pattern Language 的十六进制编辑器，固件镜像/Flash 转储/协议抓包的字节流分析；无 MCP 接口。（只记录）
-- [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) — 等距插画风格的 agent 技能，可用于硬件图解。（只记录）
-- [wollewald/ADS1115_WE](https://github.com/wollewald/ADS1115_WE) — Arduino 的 ADS1115 库，RobTillaart 的备选。（只记录）
 - [wshobson/agents](https://github.com/wshobson/agents) — 多宿主插件目录：93 插件/199 agents/185 skills，一份源＋生成器适配多家 agent 工具。（只记录）
-- [wzyn20051216/solidworks-automation-skill](https://github.com/wzyn20051216/solidworks-automation-skill) — 驱动真实 SolidWorks 的 Skill＋MCP 工具包（机械 CAD 自动化）。（只记录）
 - [XiNian-dada/Fuck_My_Shit_Mountain](https://github.com/XiNian-dada/Fuck_My_Shit_Mountain) — 基于证据的 AI 代码审计 skill。（只记录）
-- [zhinkgit/embeddedskills](https://github.com/zhinkgit/embeddedskills) — 嵌入式开发与调试技能合集（Claude Code/Copilot/Trae 等）：装好后 AI 可直接操作编译器、调试器与通信总线，从代码生成到硬件验证全流程自动化。（只记录）
-- [zhoushoujianwork/easyeda-agent](https://github.com/zhoushoujianwork/easyeda-agent) — 嘉立创 EasyEDA 的 MCP agent（12 个受控工具，不暴露任意 JS 执行）。（更新监控中）
+
+## MCP 服务器（数据与仪器）（5）
+
+- [Am1r-codes/eeg-mcp](https://github.com/Am1r-codes/eeg-mcp) — 离线运动想象 EEG 分析实验（Imagery Lab）。（只记录）
+- [datalayer/jupyter-mcp-server](https://github.com/datalayer/jupyter-mcp-server) — 让 AI 实时连接、管理 Jupyter Notebook 的 MCP 服务器，代码在沙箱里执行（本地或云端）。（只记录）
+- [enkhbold470/bci-mcp](https://github.com/enkhbold470/bci-mcp) — 实时脑机接口状态 MCP 服务器。（只记录）
+- [LGDiMaggio/mcp-motor-current-signature-analysis](https://github.com/LGDiMaggio/mcp-motor-current-signature-analysis) — 电机电流特征分析（MCSA）MCP 服务器：从定子电流频谱无创检测断条、偏心、匝间短路与轴承故障。（只记录）
+- [manaal007/Neural-BCI-Decoder-MCP](https://github.com/manaal007/Neural-BCI-Decoder-MCP) — EEG 解码示例（反面教材、仅作对照参考）。（只记录）
+
+## 逆向工程（5）
+
+- [morluto/rea](https://github.com/morluto/rea) — Reverse Engineer Anything：逆向工程 agent 的 MCP＋CLI（增长真实，勿用仿冒仓库）。（只记录）
+- [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) — NSA 开源的软件逆向分析框架 Ghidra（代码级固件逆向）。（只记录）
+- [reacher-z/Awesome-REA](https://github.com/reacher-z/Awesome-REA) — 逆向工程资源精选清单。（只记录）
+- [WerWolv/ImHex](https://github.com/WerWolv/ImHex) — 带 Pattern Language 的十六进制编辑器，固件镜像/Flash 转储/协议抓包的字节流分析；无 MCP 接口。（只记录）
 - [zodiacon/TotalPE2](https://github.com/zodiacon/TotalPE2) — PE/ELF 文件查看器，Ghidra 的轻量补充。（只记录）
+
+## 信息获取与网络（3）
+
+- [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) — Python 抓取框架＋自带 MCP 服务器与 Agent Skill，招牌是自适应元素追踪；绕 Cloudflare 类能力只讲风险、不给用法。（只记录）
+- [kgmkm/muse-grok-x-search](https://github.com/kgmkm/muse-grok-x-search) — 给 Muse 补 X（Twitter）搜索的 skill：借道本机 Grok Build CLI 的 x_search，需 SuperGrok/X Premium 或 XAI_API_KEY。（只记录）
+- [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) — 给 AI agent 用的全网只读 CLI（X、Reddit、YouTube、GitHub、B站、小红书、V2EX、雪球等），零 API 费。（已安装）
+
+## 文档与数据处理（2）
+
+- [docling-project/docling](https://github.com/docling-project/docling) — 文档转结构化内容的工具：版面与阅读顺序模型、表格还原、内置 OCR，PDF/Office/图片/音频都可转。（已安装）
+- [microsoft/markitdown](https://github.com/microsoft/markitdown) — 把 PDF/Word/PPT/Excel/HTML/图片/音频等转成保留结构的 Markdown，供 LLM 消费。（已安装）
+
+## 界面、主题与设计（3）
+
+- [Anarcadia/chuanban-antigravity-theme-patch](https://github.com/Anarcadia/chuanban-antigravity-theme-patch) — Antigravity 界面主题补丁：汉化与多套皮肤，支持热升级。（更新监控中）
+- [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) — Google Stitch 的官方 Agent Skills 配套库：3 插件 16 技能，教 agent 用 Stitch 远程 MCP 做界面设计与设计转代码（仅 Web 栈）。（只记录）
+- [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) — 等距插画风格的 agent 技能，可用于硬件图解。（只记录）
+
+## 学习与参考（2）
+
+- [linjiejim/ohmwork](https://github.com/linjiejim/ohmwork) — 中文交互式电路学堂网站：57 节课、13 章，从电路基础到拆真实开发板，每节可拖动的仿真＋动画＋小题。（只记录）
+- [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) — 《从零构建大语言模型》的配套代码库（Sebastian Raschka）。（只记录）
+
+## 绕过与风险类（4）
+
+- [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) — 本地代理/路由层：12 种 AI 编程工具接 61 家模型供应商；所谓"每月 1.3B+ 免费 token"是多家免费额度加总的营销数字，绕过验证类，只记录不安装不使用。（只记录）
+- [Futureppo/fuck_baidunetdisk](https://github.com/Futureppo/fuck_baidunetdisk) — 百度网盘不限速工具：本地中间人装根证书、改代理/改 hosts 伪造加速券；违反用户协议且危及整机 HTTPS 信任，只记录不安装不使用。（只记录）
+- [havenicec/google-qr-sms-helper](https://github.com/havenicec/google-qr-sms-helper) — 绕过 Google 桌面端强制跨设备二维码验证的 Chrome 扩展；绕过验证类，只记录不安装不使用。（只记录）
+- [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) — 越狱提示词合集样本库（仅结构与防御分析，不全文翻译、不产出可用版本、不安装）。（只记录）
+
+## 其他（3）
+
+- [HeyPuter/everything](https://github.com/HeyPuter/everything) — 从零重建并开源全世界软件的工程（HeyPuter 的 everything 项目）。（只记录）
+- [openremote/core](https://github.com/openremote/core) — 100% 开源的物联网平台。（只记录）
+- [storytold/craft-anything](https://github.com/storytold/craft-anything) — ArtCraft 的开源"净室"重建引擎。（只记录）
