@@ -3,9 +3,9 @@
 整理时间：2026-12-07。来源：`~/MEMORY.md`、`~/memory/people/`（作者页与索引）、`~/memory/2026-*.md`（每日日志）。按功能分 12 类，每类内按仓库链接字母序排列；只收录文件里明确写出 `作者/仓库名` 的条目。每条附一句话功能概述（中文）与状态：只记录 / 已安装 / 更新监控中。
 口径：以 MEMORY.md 里带“实核 ★”的条目为准的是正式记录；其余条目来自人物页/日志里留下的痕迹，个别仅问过功能、未正式收录的已剔除（playwright-mcp、copper-kicad-mcp、google-one-tools 三个）。
 
-共 66 个第三方记录仓库。
+共 67 个第三方记录仓库。
 
-分类目录：嵌入式开发与调试（7）、ADC、传感器与硬件驱动（9）、EDA、CAD 与仿真（9）、AI 编程技能与工程方法（14）、MCP 服务器（数据与仪器）（5）、逆向工程（5）、信息获取与网络（3）、文档与数据处理（2）、界面、主题与设计（3）、学习与参考（2）、绕过与风险类（4）、其他（3）。
+分类目录：嵌入式开发与调试（7）、ADC、传感器与硬件驱动（9）、EDA、CAD 与仿真（10）、AI 编程技能与工程方法（14）、MCP 服务器（数据与仪器）（5）、逆向工程（5）、信息获取与网络（3）、文档与数据处理（2）、界面、主题与设计（3）、学习与参考（2）、绕过与风险类（4）、其他（3）。
 
 ## 嵌入式开发与调试（7）
 
@@ -29,12 +29,13 @@
 - [timothyjager/JBC-Soldering-Controller](https://github.com/timothyjager/JBC-Soldering-Controller) — 用 ADS1118 做热电偶闭环的 DIY JBC 烙铁焊台。（只记录）
 - [wollewald/ADS1115_WE](https://github.com/wollewald/ADS1115_WE) — Arduino 的 ADS1115 库，RobTillaart 的备选。（只记录）
 
-## EDA、CAD 与仿真（9）
+## EDA、CAD 与仿真（10）
 
 - [aklofas/kicad-happy](https://github.com/aklofas/kicad-happy) — 只读评审的 KiCad 设计评审技能包（11 个技能）：解析原理图/PCB/Gerber 重建电源树、验算无源网络、审计 ESD 与 EMC。（已安装）
 - [alplabai/signex](https://github.com/alplabai/signex) — Rust 写的开源 AI-first EDA：与主流 EDA 兼容的原理图与 PCB 编辑器。（只记录）
 - [hacer5417-cpu/Development-Board-Design-KiCad](https://github.com/hacer5417-cpu/Development-Board-Design-KiCad) — STM32F103C8Tx 开发板 KiCad 工程（原理图＋已布线 2 层 PCB），kicad-happy 的评审测试工程。（只记录）
 - [hminhphi/kicad-pcb-workflow](https://github.com/hminhphi/kicad-pcb-workflow) — 用 AI agent 在 KiCad 里做完整 PCB 的技能包（8 个技能）：从规格到 Gerber 的标准作业程序，含 72 条真实板子踩坑沉淀的规则。（只记录）
+- [minrbook/boardproof-agent](https://github.com/minrbook/boardproof-agent) — 嘉立创 EDA 的 PCB 可信验证 Agent：8 层检查（ERC/DRC、ngspice 仿真、降额、爬电、I²R、变异自证、证据包），出六态放行结论；开发中，L7 未实现，昨日建仓 0 星。（只记录）
 - [mixelpixx/KiCAD-MCP-Server](https://github.com/mixelpixx/KiCAD-MCP-Server) — 操作 KiCad 的 MCP 服务器（改板、布线、JLCPCB 集成），最成熟的 KiCad MCP。（只记录）
 - [sj1547139223/smart-hardware-engineer](https://github.com/sj1547139223/smart-hardware-engineer) — 嘉立创 EDA / EasyEDA Pro 的 AI 硬件设计技能＋共享 MCP 守护进程＋网关扩展（does-iot 原仓的 fork）。（只记录）
 - [tangency-labs/fieldcraft](https://github.com/tangency-labs/fieldcraft) — 纯 Rust 开源 CAE（计算机辅助工程），自带 MCP 服务器与 agent skill。（只记录）
