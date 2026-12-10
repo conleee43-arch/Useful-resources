@@ -3,9 +3,9 @@
 整理时间：2026-12-07。来源：`~/MEMORY.md`、`~/memory/people/`（作者页与索引）、`~/memory/2026-*.md`（每日日志）。按功能分 12 类，每类内按仓库链接字母序排列；只收录文件里明确写出 `作者/仓库名` 的条目。每条附一句话功能概述（中文）与状态：只记录 / 已安装 / 更新监控中。
 口径：以 MEMORY.md 里带“实核 ★”的条目为准的是正式记录；其余条目来自人物页/日志里留下的痕迹，个别仅问过功能、未正式收录的已剔除（playwright-mcp、copper-kicad-mcp、google-one-tools 三个）。
 
-共 67 个第三方记录仓库。
+共 68 个第三方记录仓库。
 
-分类目录：嵌入式开发与调试（7）、ADC、传感器与硬件驱动（9）、EDA、CAD 与仿真（10）、AI 编程技能与工程方法（14）、MCP 服务器（数据与仪器）（5）、逆向工程（5）、信息获取与网络（3）、文档与数据处理（2）、界面、主题与设计（3）、学习与参考（2）、绕过与风险类（4）、其他（3）。
+分类目录：嵌入式开发与调试（7）、ADC、传感器与硬件驱动（9）、EDA、CAD 与仿真（10）、AI 编程技能与工程方法（14）、MCP 服务器（数据与仪器）（5）、逆向工程（6）、信息获取与网络（3）、文档与数据处理（2）、界面、主题与设计（3）、学习与参考（2）、绕过与风险类（4）、其他（3）。
 
 ## 嵌入式开发与调试（7）
 
@@ -67,11 +67,12 @@
 - [LGDiMaggio/mcp-motor-current-signature-analysis](https://github.com/LGDiMaggio/mcp-motor-current-signature-analysis) — 电机电流特征分析（MCSA）MCP 服务器：从定子电流频谱无创检测断条、偏心、匝间短路与轴承故障。（只记录）
 - [manaal007/Neural-BCI-Decoder-MCP](https://github.com/manaal007/Neural-BCI-Decoder-MCP) — EEG 解码示例（反面教材、仅作对照参考）。（只记录）
 
-## 逆向工程（5）
+## 逆向工程（6）
 
 - [morluto/rea](https://github.com/morluto/rea) — Reverse Engineer Anything：逆向工程 agent 的 MCP＋CLI（增长真实，勿用仿冒仓库）。（只记录）
 - [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) — NSA 开源的软件逆向分析框架 Ghidra（代码级固件逆向）。（只记录）
 - [reacher-z/Awesome-REA](https://github.com/reacher-z/Awesome-REA) — 逆向工程资源精选清单。（只记录）
+- [sai2fast/zword](https://github.com/sai2fast/zword) — 给 AI agent 用的反编译引擎：整二进制反成带类型 C 伪代码，自带 MCP 服务器，Ghidra 的补充、不是替代；性能数字为项目自测、未独立复核。（只记录）
 - [WerWolv/ImHex](https://github.com/WerWolv/ImHex) — 带 Pattern Language 的十六进制编辑器，固件镜像/Flash 转储/协议抓包的字节流分析；无 MCP 接口。（只记录）
 - [zodiacon/TotalPE2](https://github.com/zodiacon/TotalPE2) — PE/ELF 文件查看器，Ghidra 的轻量补充。（只记录）
 
