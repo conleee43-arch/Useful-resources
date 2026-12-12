@@ -41,7 +41,7 @@
 - [tangency-labs/fieldcraft](https://github.com/tangency-labs/fieldcraft) — 纯 Rust 开源 CAE（计算机辅助工程），自带 MCP 服务器与 agent skill。（只记录）
 - [wzyn20051216/solidworks-automation-skill](https://github.com/wzyn20051216/solidworks-automation-skill) — 驱动真实 SolidWorks 的 Skill＋MCP 工具包（机械 CAD 自动化）。（只记录）
 - [zhoushoujianwork/easyeda-agent](https://github.com/zhoushoujianwork/easyeda-agent) — 嘉立创 EasyEDA 的 MCP agent（12 个受控工具，不暴露任意 JS 执行）。（更新监控中）
-- [zrecore/kicad-em-fdtd](https://github.com/zrecore/kicad-em-fdtd) — KiCad 的 3D FDTD 电磁仿真插件（Vulkan GPU）：板级场仿真出 S11 与场分布动画，带芯片天线 keepout 检查；macOS 原型阶段，Windows 未就绪。（只记录）
+- [zrecore/kicad-em-fdtd](https://github.com/zrecore/kicad-em-fdtd) — KiCad 的 3D FDTD 电磁仿真插件（Vulkan GPU）：板级场仿真出 S11 与场分布动画，带芯片天线 keepout 检查；macOS 原型阶段，Windows 未就绪。（更新监控中）
 
 ## AI 编程技能与工程方法（14）
 
