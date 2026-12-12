@@ -3,9 +3,9 @@
 整理时间：2026-12-07。来源：`~/MEMORY.md`、`~/memory/people/`（作者页与索引）、`~/memory/2026-*.md`（每日日志）。按功能分 12 类，每类内按仓库链接字母序排列；只收录文件里明确写出 `作者/仓库名` 的条目。每条附一句话功能概述（中文）与状态：只记录 / 已安装 / 更新监控中。
 口径：以 MEMORY.md 里带“实核 ★”的条目为准的是正式记录；其余条目来自人物页/日志里留下的痕迹，个别仅问过功能、未正式收录的已剔除（playwright-mcp、copper-kicad-mcp、google-one-tools 三个）。
 
-共 69 个第三方记录仓库。
+共 70 个第三方记录仓库。
 
-分类目录：嵌入式开发与调试（7）、ADC、传感器与硬件驱动（9）、EDA、CAD 与仿真（10）、AI 编程技能与工程方法（14）、MCP 服务器（数据与仪器）（5）、逆向工程（6）、信息获取与网络（4）、文档与数据处理（2）、界面、主题与设计（3）、学习与参考（2）、绕过与风险类（4）、其他（3）。
+分类目录：嵌入式开发与调试（7）、ADC、传感器与硬件驱动（9）、EDA、CAD 与仿真（11）、AI 编程技能与工程方法（14）、MCP 服务器（数据与仪器）（5）、逆向工程（6）、信息获取与网络（4）、文档与数据处理（2）、界面、主题与设计（3）、学习与参考（2）、绕过与风险类（4）、其他（3）。
 
 ## 嵌入式开发与调试（7）
 
@@ -29,7 +29,7 @@
 - [timothyjager/JBC-Soldering-Controller](https://github.com/timothyjager/JBC-Soldering-Controller) — 用 ADS1118 做热电偶闭环的 DIY JBC 烙铁焊台。（只记录）
 - [wollewald/ADS1115_WE](https://github.com/wollewald/ADS1115_WE) — Arduino 的 ADS1115 库，RobTillaart 的备选。（只记录）
 
-## EDA、CAD 与仿真（10）
+## EDA、CAD 与仿真（11）
 
 - [aklofas/kicad-happy](https://github.com/aklofas/kicad-happy) — 只读评审的 KiCad 设计评审技能包（11 个技能）：解析原理图/PCB/Gerber 重建电源树、验算无源网络、审计 ESD 与 EMC。（已安装）
 - [alplabai/signex](https://github.com/alplabai/signex) — Rust 写的开源 AI-first EDA：与主流 EDA 兼容的原理图与 PCB 编辑器。（只记录）
@@ -41,6 +41,7 @@
 - [tangency-labs/fieldcraft](https://github.com/tangency-labs/fieldcraft) — 纯 Rust 开源 CAE（计算机辅助工程），自带 MCP 服务器与 agent skill。（只记录）
 - [wzyn20051216/solidworks-automation-skill](https://github.com/wzyn20051216/solidworks-automation-skill) — 驱动真实 SolidWorks 的 Skill＋MCP 工具包（机械 CAD 自动化）。（只记录）
 - [zhoushoujianwork/easyeda-agent](https://github.com/zhoushoujianwork/easyeda-agent) — 嘉立创 EasyEDA 的 MCP agent（12 个受控工具，不暴露任意 JS 执行）。（更新监控中）
+- [zrecore/kicad-em-fdtd](https://github.com/zrecore/kicad-em-fdtd) — KiCad 的 3D FDTD 电磁仿真插件（Vulkan GPU）：板级场仿真出 S11 与场分布动画，带芯片天线 keepout 检查；macOS 原型阶段，Windows 未就绪。（只记录）
 
 ## AI 编程技能与工程方法（14）
 
