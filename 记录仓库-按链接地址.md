@@ -63,7 +63,7 @@
 ## MCP 服务器（数据与仪器）（7）
 
 - [Am1r-codes/eeg-mcp](https://github.com/Am1r-codes/eeg-mcp) — 离线运动想象 EEG 分析实验（Imagery Lab）。（只记录）
-- [amahpour/rigol_dp832_mcp_server](https://github.com/amahpour/rigol_dp832_mcp_server) — Rigol DP832 可编程电源的 MCP 服务器：以太网 VISA 连接，局域网自动发现，三通道设置/输出/测量与 OCP/OVP 保护。（只记录）
+- [amahpour/rigol_dp832_mcp_server](https://github.com/amahpour/rigol_dp832_mcp_server) — Rigol DP832 可编程电源的 MCP 服务器：以太网 VISA 连接（基础款无 LAN，需 DP832A 或接口选件），局域网自动发现，三通道设置/输出/测量与 OCP/OVP 保护。（只记录）
 - [datalayer/jupyter-mcp-server](https://github.com/datalayer/jupyter-mcp-server) — 让 AI 实时连接、管理 Jupyter Notebook 的 MCP 服务器，代码在沙箱里执行（本地或云端）。（只记录）
 - [enkhbold470/bci-mcp](https://github.com/enkhbold470/bci-mcp) — 实时脑机接口状态 MCP 服务器。（只记录）
 - [LGDiMaggio/mcp-motor-current-signature-analysis](https://github.com/LGDiMaggio/mcp-motor-current-signature-analysis) — 电机电流特征分析（MCSA）MCP 服务器：从定子电流频谱无创检测断条、偏心、匝间短路与轴承故障。（只记录）
