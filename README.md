@@ -3,9 +3,9 @@
 整理时间：2026-12-07。来源：`~/MEMORY.md`、`~/memory/people/`（作者页与索引）、`~/memory/2026-*.md`（每日日志）。按功能分 12 类，每类内按仓库链接字母序排列；只收录文件里明确写出 `作者/仓库名` 的条目。每条附一句话功能概述（中文）与状态：只记录 / 已安装 / 更新监控中。
 口径：以 MEMORY.md 里带“实核 ★”的条目为准的是正式记录；其余条目来自人物页/日志里留下的痕迹，个别仅问过功能、未正式收录的已剔除（playwright-mcp、copper-kicad-mcp、google-one-tools 三个）。
 
-共 72 个第三方记录仓库。
+共 73 个第三方记录仓库。
 
-分类目录：嵌入式开发与调试（7）、ADC、传感器与硬件驱动（9）、EDA、CAD 与仿真（11）、AI 编程技能与工程方法（14）、MCP 服务器（数据与仪器）（5）、逆向工程（6）、信息获取与网络（4）、文档与数据处理（2）、界面、主题与设计（4）、学习与参考（2）、绕过与风险类（5）、其他（3）。
+分类目录：嵌入式开发与调试（7）、ADC、传感器与硬件驱动（9）、EDA、CAD 与仿真（11）、AI 编程技能与工程方法（14）、MCP 服务器（数据与仪器）（6）、逆向工程（6）、信息获取与网络（4）、文档与数据处理（2）、界面、主题与设计（4）、学习与参考（2）、绕过与风险类（5）、其他（3）。
 
 ## 嵌入式开发与调试（7）
 
@@ -60,12 +60,13 @@
 - [wshobson/agents](https://github.com/wshobson/agents) — 多宿主插件目录：93 插件/199 agents/185 skills，一份源＋生成器适配多家 agent 工具。（只记录）
 - [XiNian-dada/Fuck_My_Shit_Mountain](https://github.com/XiNian-dada/Fuck_My_Shit_Mountain) — 基于证据的 AI 代码审计 skill。（只记录）
 
-## MCP 服务器（数据与仪器）（5）
+## MCP 服务器（数据与仪器）（6）
 
 - [Am1r-codes/eeg-mcp](https://github.com/Am1r-codes/eeg-mcp) — 离线运动想象 EEG 分析实验（Imagery Lab）。（只记录）
 - [datalayer/jupyter-mcp-server](https://github.com/datalayer/jupyter-mcp-server) — 让 AI 实时连接、管理 Jupyter Notebook 的 MCP 服务器，代码在沙箱里执行（本地或云端）。（只记录）
 - [enkhbold470/bci-mcp](https://github.com/enkhbold470/bci-mcp) — 实时脑机接口状态 MCP 服务器。（只记录）
 - [LGDiMaggio/mcp-motor-current-signature-analysis](https://github.com/LGDiMaggio/mcp-motor-current-signature-analysis) — 电机电流特征分析（MCSA）MCP 服务器：从定子电流频谱无创检测断条、偏心、匝间短路与轴承故障。（只记录）
+- [mabl/pyMSO5000](https://github.com/mabl/pyMSO5000) — Rigol MSO5000 示波器的 Python 客户端＋MCP 服务器：SCPI 定义从固件提取、调用先本地校验参数，走 VISA 控制通道/触发/测量/波形采集。（只记录）
 - [manaal007/Neural-BCI-Decoder-MCP](https://github.com/manaal007/Neural-BCI-Decoder-MCP) — EEG 解码示例（反面教材、仅作对照参考）。（只记录）
 
 ## 逆向工程（6）
