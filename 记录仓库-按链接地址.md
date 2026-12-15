@@ -1,17 +1,18 @@
 # 记录仓库
 
-整理时间：2026-12-07。来源：`~/MEMORY.md`、`~/memory/people/`（作者页与索引）、`~/memory/2026-*.md`（每日日志）。按功能分 12 类，每类内按仓库链接字母序排列；只收录文件里明确写出 `作者/仓库名` 的条目。每条附一句话功能概述（中文）与状态：只记录 / 已安装 / 更新监控中。
+整理时间：2026-12-07，2026-12-14 更新。来源：`~/MEMORY.md`、`~/memory/people/`（作者页与索引）、`~/memory/2026-*.md`（每日日志）。按功能分 12 类，每类内按仓库链接字母序排列；只收录文件里明确写出 `作者/仓库名` 的条目。每条附一句话功能概述（中文）与状态：只记录 / 已安装 / 更新监控中。
 口径：以 MEMORY.md 里带“实核 ★”的条目为准的是正式记录；其余条目来自人物页/日志里留下的痕迹，个别仅问过功能、未正式收录的已剔除（playwright-mcp、copper-kicad-mcp、google-one-tools 三个）。
 
-共 75 个第三方记录仓库。
+共 77 个第三方记录仓库。
 
-分类目录：嵌入式开发与调试（7）、ADC、传感器与硬件驱动（9）、EDA、CAD 与仿真（11）、AI 编程技能与工程方法（14）、MCP 服务器（数据与仪器）（7）、逆向工程（6）、信息获取与网络（5）、文档与数据处理（2）、界面、主题与设计（4）、学习与参考（2）、绕过与风险类（5）、其他（3）。
+分类目录：嵌入式开发与调试（8）、ADC、传感器与硬件驱动（9）、EDA、CAD 与仿真（11）、AI 编程技能与工程方法（14）、MCP 服务器（数据与仪器）（7）、逆向工程（6）、信息获取与网络（5）、文档与数据处理（2）、界面、主题与设计（4）、学习与参考（2）、绕过与风险类（6）、其他（3）。
 
-## 嵌入式开发与调试（7）
+## 嵌入式开发与调试（8）
 
 - [Adancurusul/embedded-debugger-mcp](https://github.com/Adancurusul/embedded-debugger-mcp) — 以 probe-rs/OpenOCD 调试 MCU 的 MCP 服务器（源码级故障定位、寄存器解码），jlink-mcp 的备选路线。（只记录）
 - [Adancurusul/serial-mcp-server](https://github.com/Adancurusul/serial-mcp-server) — Rust 写的串口/UART MCP 服务器与 CLI，带 JSON 宏自动化与 agent 技能，可做可重复的定时串口流程。（只记录）
-- [Cognitohazard/ltspice-mcp](https://github.com/Cognitohazard/ltspice-mcp) — 操作 LTspice 的 MCP 服务器：跑仿真返回具名数值、改 .asc、扫参、后台断点续查。（只记录）
+- [analogdevicesinc/ltspice-reference](https://github.com/analogdevicesinc/ltspice-reference) — Analog Devices 官方 LTspice 参考文档仓库；官方 MCP 服务器 ltspice-mcp-bridge.exe 随 LTspice 26.1+ 内置（Tools > Configure Third-Party AI Assistants 配置），操作打开的原理图跑仿真读结果，非 GitHub 发布。（只记录）
+- [Cognitohazard/ltspice-mcp](https://github.com/Cognitohazard/ltspice-mcp) — 第三方（非官方）LTspice MCP 服务器：跑仿真返回具名数值、改 .asc、扫参、后台断点续查，偏无窗口批量仿真。（只记录）
 - [cunjun/McuBuddy](https://github.com/cunjun/McuBuddy) — AI 调试 MCU/固件的 MCP 服务器：探针连接、Keil 构建烧录、ELF 故障定位、FreeRTOS 检查；硬件只在两款 STM32 上验证过。（只记录）
 - [Klievan/jlink-mcp](https://github.com/Klievan/jlink-mcp) — J-Link 调试 MCP 服务器（48 个工具：烧录、断点、GDB、RTT、读故障寄存器、CMSIS-SVD 解码）。（只记录）
 - [wdcjx/Embedded-programming](https://github.com/wdcjx/Embedded-programming) — 给 AI Agent 用的 STM32 开发 skill（embed）：三层防线（SKILL.md＋references＋validator），LH32M0G3XX skill 的范本。（只记录）
@@ -104,12 +105,13 @@
 - [linjiejim/ohmwork](https://github.com/linjiejim/ohmwork) — 中文交互式电路学堂网站：57 节课、13 章，从电路基础到拆真实开发板，每节可拖动的仿真＋动画＋小题。（只记录）
 - [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) — 《从零构建大语言模型》的配套代码库（Sebastian Raschka）。（只记录）
 
-## 绕过与风险类（5）
+## 绕过与风险类（6）
 
 - [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) — 本地代理/路由层：12 种 AI 编程工具接 61 家模型供应商；所谓"每月 1.3B+ 免费 token"是多家免费额度加总的营销数字，绕过验证类，只记录不安装不使用。（只记录）
 - [Dgkncn/antigravity-breakarmor](https://github.com/Dgkncn/antigravity-breakarmor) — Antigravity「满血直通」部署套件（防截断规约/Hook/更新冻结）：改客户端环境与模型行为约束的绕过类工具，违反条款且账号有风险，只记录不安装不使用。（只记录）
 - [Futureppo/fuck_baidunetdisk](https://github.com/Futureppo/fuck_baidunetdisk) — 百度网盘不限速工具：本地中间人装根证书、改代理/改 hosts 伪造加速券；违反用户协议且危及整机 HTTPS 信任，只记录不安装不使用。（只记录）
 - [havenicec/google-qr-sms-helper](https://github.com/havenicec/google-qr-sms-helper) — 绕过 Google 桌面端强制跨设备二维码验证的 Chrome 扩展；绕过验证类，只记录不安装不使用。（只记录）
+- [iliaoke/AntiGravity-Unlocked](https://github.com/iliaoke/AntiGravity-Unlocked) — 跨平台 Google Antigravity 全客户端地区限制解锁工具（桌面端、agy CLI、VS Code 扩展、Remote SSH/WSL2），通过修改本地客户端实现；绕过地区限制类，只记录不安装不使用。（只记录）
 - [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) — 越狱提示词合集样本库（仅结构与防御分析，不全文翻译、不产出可用版本、不安装）。（只记录）
 
 ## 其他（3）
