@@ -1,13 +1,13 @@
 # 记录仓库
 
-整理时间：2026-12-07，2026-12-21 更新。来源：`~/MEMORY.md`、`~/memory/people/`（作者页与索引）、`~/memory/2026-*.md`（每日日志）。按功能分 12 类，每类内按仓库链接字母序排列；只收录文件里明确写出 `作者/仓库名` 的条目。每条附一句话功能概述（中文）与状态：只记录 / 已安装 / 更新监控中。
+整理时间：2026-12-07，2026-12-23 更新。来源：`~/MEMORY.md`、`~/memory/people/`（作者页与索引）、`~/memory/2026-*.md`（每日日志）。按功能分 12 类，每类内按仓库链接字母序排列；只收录文件里明确写出 `作者/仓库名` 的条目。每条附一句话功能概述（中文）与状态：只记录 / 已安装 / 更新监控中。
 口径：以 MEMORY.md 里带“实核 ★”的条目为准的是正式记录；其余条目来自人物页/日志里留下的痕迹，个别仅问过功能、未正式收录的已剔除（playwright-mcp、copper-kicad-mcp、google-one-tools 三个）。
 
-共 83 个第三方记录仓库。
+共 86 个第三方记录仓库。
 
-分类目录：嵌入式开发与调试（9）、ADC、传感器与硬件驱动（9）、EDA、CAD 与仿真（12）、AI 编程技能与工程方法（18）、MCP 服务器（数据与仪器）（7）、逆向工程（6）、信息获取与网络（5）、文档与数据处理（2）、界面、主题与设计（4）、学习与参考（2）、绕过与风险类（6）、其他（3）。
+分类目录：嵌入式开发与调试（11）、ADC、传感器与硬件驱动（9）、EDA、CAD 与仿真（13）、AI 编程技能与工程方法（18）、MCP 服务器（数据与仪器）（7）、逆向工程（6）、信息获取与网络（5）、文档与数据处理（2）、界面、主题与设计（4）、学习与参考（2）、绕过与风险类（6）、其他（3）。
 
-## 嵌入式开发与调试（9）
+## 嵌入式开发与调试（11）
 
 - [Adancurusul/embedded-debugger-mcp](https://github.com/Adancurusul/embedded-debugger-mcp) — 以 probe-rs/OpenOCD 调试 MCU 的 MCP 服务器（源码级故障定位、寄存器解码），jlink-mcp 的备选路线。（只记录）
 - [Adancurusul/serial-mcp-server](https://github.com/Adancurusul/serial-mcp-server) — Rust 写的串口/UART MCP 服务器与 CLI，带 JSON 宏自动化与 agent 技能，可做可重复的定时串口流程。（只记录）
@@ -15,6 +15,8 @@
 - [Cognitohazard/ltspice-mcp](https://github.com/Cognitohazard/ltspice-mcp) — 第三方（非官方）LTspice MCP 服务器：跑仿真返回具名数值、改 .asc、扫参、后台断点续查，偏无窗口批量仿真。（只记录）
 - [cunjun/McuBuddy](https://github.com/cunjun/McuBuddy) — AI 调试 MCU/固件的 MCP 服务器：探针连接、Keil 构建烧录、ELF 故障定位、FreeRTOS 检查；硬件只在两款 STM32 上验证过。（只记录）
 - [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) — 把 $5 ESP32-S3 的 Wi-Fi 射频当 SDR 跑软件 LTE：无 modem 芯片、无实体 SIM（SoftSIM），真 IP＋UDP/TCP socket，附纯接收小区扫描器；10MHz 可用、20MHz 实验，发射在授权频段仅限实验室。（只记录）
+- [justler/smoker-pid-pico](https://github.com/justler/smoker-pid-pico) — 第三方个人项目（2026-12-21 新建，0 star）：Pico 2 W 电熏炉 PID 温控（MicroPython），PT1000+MAX31865 三线制、SSR 时间比例输出、继电自整定、OLED+Web UI、多段升温程序与分层安全切断（超温/传感器故障锁存、看门狗、复位默认关断）；控制逻辑经 PC 仿真单测，硬件驱动未上实机。（只记录）
+- [KINGSTON-115/llm-pid-tuner](https://github.com/KINGSTON-115/llm-pid-tuner) — 第三方开源 LLM 自动 PID 调参工具（中文，MIT，桌面版 v2.7.0）：温控仿真逐轮验证、串口接 Arduino/ESP32 等控制板、MATLAB/Simulink，支持增量式 PID/前馈/LADRC 与抗扰复验，附独立 pid-tuning Agent Skill；实机调参须值守并保留独立限温与物理断电。（只记录）
 - [Klievan/jlink-mcp](https://github.com/Klievan/jlink-mcp) — J-Link 调试 MCP 服务器（48 个工具：烧录、断点、GDB、RTT、读故障寄存器、CMSIS-SVD 解码）。（只记录）
 - [wdcjx/Embedded-programming](https://github.com/wdcjx/Embedded-programming) — 给 AI Agent 用的 STM32 开发 skill（embed）：三层防线（SKILL.md＋references＋validator），LH32M0G3XX skill 的范本。（只记录）
 - [zhinkgit/embeddedskills](https://github.com/zhinkgit/embeddedskills) — 嵌入式开发与调试技能合集（Claude Code/Copilot/Trae 等）：装好后 AI 可直接操作编译器、调试器与通信总线，从代码生成到硬件验证全流程自动化。（只记录）
@@ -31,7 +33,7 @@
 - [timothyjager/JBC-Soldering-Controller](https://github.com/timothyjager/JBC-Soldering-Controller) — 用 ADS1118 做热电偶闭环的 DIY JBC 烙铁焊台。（只记录）
 - [wollewald/ADS1115_WE](https://github.com/wollewald/ADS1115_WE) — Arduino 的 ADS1115 库，RobTillaart 的备选。（只记录）
 
-## EDA、CAD 与仿真（12）
+## EDA、CAD 与仿真（13）
 
 - [aklofas/kicad-happy](https://github.com/aklofas/kicad-happy) — 只读评审的 KiCad 设计评审技能包（11 个技能）：解析原理图/PCB/Gerber 重建电源树、验算无源网络、审计 ESD 与 EMC。（已安装）
 - [alplabai/signex](https://github.com/alplabai/signex) — Rust 写的开源 AI-first EDA：与主流 EDA 兼容的原理图与 PCB 编辑器。（更新监控中）
@@ -39,6 +41,7 @@
 - [hminhphi/kicad-pcb-workflow](https://github.com/hminhphi/kicad-pcb-workflow) — 用 AI agent 在 KiCad 里做完整 PCB 的技能包（8 个技能）：从规格到 Gerber 的标准作业程序，含 72 条真实板子踩坑沉淀的规则。（只记录）
 - [minrbook/boardproof-agent](https://github.com/minrbook/boardproof-agent) — 嘉立创 EDA 的 PCB 可信验证 Agent：8 层检查（ERC/DRC、ngspice 仿真、降额、爬电、I²R、变异自证、证据包），出六态放行结论；开发中，L7 未实现，昨日建仓 0 星。（只记录）
 - [mixelpixx/KiCAD-MCP-Server](https://github.com/mixelpixx/KiCAD-MCP-Server) — 操作 KiCad 的 MCP 服务器（改板、布线、JLCPCB 集成），最成熟的 KiCad MCP。（只记录）
+- [Open-Power-Electronics/OpenPE](https://github.com/Open-Power-Electronics/OpenPE) — 第三方开源 AI 原生电力电子桌面工作台（高校团队，Apache-2.0）：原生编辑 KiCad 10 工程文件，原理图/Layout/装配 3D 同项目同撤销历史，内置 ngspice/Pulsim 仿真与热、寄生、EMC、电源完整性插件；可调用本机 Codex/Claude Code/Antigravity 等 CLI agent 提案改图（Review 模式确认后应用），Windows/macOS/Linux 安装包。（只记录）
 - [sj1547139223/smart-hardware-engineer](https://github.com/sj1547139223/smart-hardware-engineer) — 嘉立创 EDA / EasyEDA Pro 的 AI 硬件设计技能＋共享 MCP 守护进程＋网关扩展（does-iot 原仓的 fork）。（只记录）
 - [tangency-labs/fieldcraft](https://github.com/tangency-labs/fieldcraft) — 纯 Rust 开源 CAE（计算机辅助工程），自带 MCP 服务器与 agent skill。（只记录）
 - [thibaultmthh/piaf-plm](https://github.com/thibaultmthh/piaf-plm) — Git 版硬件 PLM：零件/装配/线束/价格/设计决策全用 JSON+Markdown 存 Git，本地 3D 查看器＋BOM/接线/干涉检查 CLI；附 Piaf 空气质量监测仪整机示例（KiCad+FreeCAD 生成器，示例仅本地评估、软件 Apache-2.0）。（只记录）
