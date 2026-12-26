@@ -1,11 +1,11 @@
 # 记录仓库
 
-整理时间：2026-12-07，2026-12-24 更新。来源：`~/MEMORY.md`、`~/memory/people/`（作者页与索引）、`~/memory/2026-*.md`（每日日志）。按功能分 12 类，每类内按仓库链接字母序排列；只收录文件里明确写出 `作者/仓库名` 的条目。每条附一句话功能概述（中文）与状态：只记录 / 已安装 / 更新监控中。
+整理时间：2026-12-07，2026-12-26 更新。来源：`~/MEMORY.md`、`~/memory/people/`（作者页与索引）、`~/memory/2026-*.md`（每日日志）。按功能分 12 类，每类内按仓库链接字母序排列；只收录文件里明确写出 `作者/仓库名` 的条目。每条附一句话功能概述（中文）与状态：只记录 / 已安装 / 更新监控中。
 口径：以 MEMORY.md 里带“实核 ★”的条目为准的是正式记录；其余条目来自人物页/日志里留下的痕迹，个别仅问过功能、未正式收录的已剔除（playwright-mcp、copper-kicad-mcp、google-one-tools 三个）。
 
-共 87 个第三方记录仓库。
+共 88 个第三方记录仓库。
 
-分类目录：嵌入式开发与调试（11）、ADC、传感器与硬件驱动（9）、EDA、CAD 与仿真（13）、AI 编程技能与工程方法（19）、MCP 服务器（数据与仪器）（7）、逆向工程（6）、信息获取与网络（5）、文档与数据处理（2）、界面、主题与设计（4）、学习与参考（2）、绕过与风险类（6）、其他（3）。
+分类目录：嵌入式开发与调试（11）、ADC、传感器与硬件驱动（9）、EDA、CAD 与仿真（13）、AI 编程技能与工程方法（20）、MCP 服务器（数据与仪器）（7）、逆向工程（6）、信息获取与网络（5）、文档与数据处理（2）、界面、主题与设计（4）、学习与参考（2）、绕过与风险类（6）、其他（3）。
 
 ## 嵌入式开发与调试（11）
 
@@ -49,7 +49,7 @@
 - [zhoushoujianwork/easyeda-agent](https://github.com/zhoushoujianwork/easyeda-agent) — 嘉立创 EasyEDA 的 MCP agent（12 个受控工具，不暴露任意 JS 执行）。（更新监控中）
 - [zrecore/kicad-em-fdtd](https://github.com/zrecore/kicad-em-fdtd) — KiCad 的 3D FDTD 电磁仿真插件（Vulkan GPU）：板级场仿真出 S11 与场分布动画，带芯片天线 keepout 检查；macOS 原型阶段，Windows 未就绪。（更新监控中）
 
-## AI 编程技能与工程方法（19）
+## AI 编程技能与工程方法（20）
 
 - [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) — 435 个生产级 agent skill 大全集（工程/产品/营销/合规/财务/C 级顾问），824 个纯标准库 Python CLI 工具，同一份源适配 Claude Code、Codex、Gemini CLI、Cursor、Antigravity 等 13 个宿主，带 VERIFIED.md 加载测试结果。（只记录）
 - [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) — 跨工具的 AI 编程 agent 记忆层：把 20 多种编程工具的会话统一成 trace 存本地 JSONL，再提炼工作流与纠正经验。（只记录）
@@ -59,6 +59,7 @@
 - [gemini-cli-extensions/conductor](https://github.com/gemini-cli-extensions/conductor) — Google 官方的规格驱动开发插件：Context → Spec & Plan → Implement，每个功能一个 track（spec.md＋plan.md）。（只记录）
 - [google-gemini/demolab](https://github.com/google-gemini/demolab) — Gemini 团队官方 skill 包，只有 deep-research 与 gemini-frontend-design 两个 skill；值得看的是"一次发布、全宿主通吃"的分发方式。（只记录）
 - [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) — 面向 Gemini API、SDK 与模型/agent 交互的官方技能集。（只记录）
+- [google-research/papervizagent](https://github.com/google-research/papervizagent) — Google Research 官方实现（原 PaperBanana，Apache-2.0）：参考图驱动的五 agent 流水线（Retriever/Planner/Stylist/Visualizer/Critic）把论文方法内容生成学术示意图与数据图，带 Streamlit 交互 demo（并行候选、2K/4K 精修）；需自备 Gemini/OpenAI/Anthropic API key 或 Vertex AI，数据集未随仓发布、仅 3 个提交且 2026-02 后未更新，官方声明为演示用途、非 Google 官方支持产品。（只记录）
 - [KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop) — 后台循环运行 CLI agent 的工具。（只记录）
 - [mattpocock/skills](https://github.com/mattpocock/skills) — 作者自己的 .agents 目录里的一套 agent 技能（"给真正的工程师用的技能"）。（只记录）
 - [microsoft/skill-recorder](https://github.com/microsoft/skill-recorder) — 桌面应用：录制屏幕上的工作过程，用 GitHub Copilot SDK 还原成意图＋步骤，生成可复用的 Skill 或 Automation。（只记录）
