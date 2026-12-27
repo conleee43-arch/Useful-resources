@@ -1,19 +1,20 @@
 # 记录仓库
 
-整理时间：2026-12-07，2026-12-26 更新。来源：`~/MEMORY.md`、`~/memory/people/`（作者页与索引）、`~/memory/2026-*.md`（每日日志）。按功能分 12 类，每类内按仓库链接字母序排列；只收录文件里明确写出 `作者/仓库名` 的条目。每条附一句话功能概述（中文）与状态：只记录 / 已安装 / 更新监控中。
+整理时间：2026-12-07，2026-12-27 更新。来源：`~/MEMORY.md`、`~/memory/people/`（作者页与索引）、`~/memory/2026-*.md`（每日日志）。按功能分 12 类，每类内按仓库链接字母序排列；只收录文件里明确写出 `作者/仓库名` 的条目。每条附一句话功能概述（中文）与状态：只记录 / 已安装 / 更新监控中。
 口径：以 MEMORY.md 里带“实核 ★”的条目为准的是正式记录；其余条目来自人物页/日志里留下的痕迹，个别仅问过功能、未正式收录的已剔除（playwright-mcp、copper-kicad-mcp、google-one-tools 三个）。
 
-共 88 个第三方记录仓库。
+共 89 个第三方记录仓库。
 
-分类目录：嵌入式开发与调试（11）、ADC、传感器与硬件驱动（9）、EDA、CAD 与仿真（13）、AI 编程技能与工程方法（20）、MCP 服务器（数据与仪器）（7）、逆向工程（6）、信息获取与网络（5）、文档与数据处理（2）、界面、主题与设计（4）、学习与参考（2）、绕过与风险类（6）、其他（3）。
+分类目录：嵌入式开发与调试（12）、ADC、传感器与硬件驱动（9）、EDA、CAD 与仿真（13）、AI 编程技能与工程方法（20）、MCP 服务器（数据与仪器）（7）、逆向工程（6）、信息获取与网络（5）、文档与数据处理（2）、界面、主题与设计（4）、学习与参考（2）、绕过与风险类（6）、其他（3）。
 
-## 嵌入式开发与调试（11）
+## 嵌入式开发与调试（12）
 
 - [Adancurusul/embedded-debugger-mcp](https://github.com/Adancurusul/embedded-debugger-mcp) — 以 probe-rs/OpenOCD 调试 MCU 的 MCP 服务器（源码级故障定位、寄存器解码），jlink-mcp 的备选路线。（只记录）
 - [Adancurusul/serial-mcp-server](https://github.com/Adancurusul/serial-mcp-server) — Rust 写的串口/UART MCP 服务器与 CLI，带 JSON 宏自动化与 agent 技能，可做可重复的定时串口流程。（只记录）
 - [analogdevicesinc/ltspice-reference](https://github.com/analogdevicesinc/ltspice-reference) — Analog Devices 官方 LTspice 参考文档仓库；官方 MCP 服务器 ltspice-mcp-bridge.exe 随 LTspice 26.1+ 内置（Tools > Configure Third-Party AI Assistants 配置），操作打开的原理图跑仿真读结果，非 GitHub 发布。（只记录）
 - [Cognitohazard/ltspice-mcp](https://github.com/Cognitohazard/ltspice-mcp) — 第三方（非官方）LTspice MCP 服务器：跑仿真返回具名数值、改 .asc、扫参、后台断点续查，偏无窗口批量仿真。（只记录）
 - [cunjun/McuBuddy](https://github.com/cunjun/McuBuddy) — AI 调试 MCU/固件的 MCP 服务器：探针连接、Keil 构建烧录、ELF 故障定位、FreeRTOS 检查；硬件只在两款 STM32 上验证过。（只记录）
+- [espressif/esp-technical-reference-manual-latex](https://github.com/espressif/esp-technical-reference-manual-latex) — 乐鑫官方技术参考手册（TRM）LaTeX 源文件仓（2026-03 公开，除 ESP8266 外全系芯片，中英双语；脚本 Apache-2.0、文档 CC-BY-SA 4.0）：源稿领先于已发布 PDF，提交历史即寄存器级勘误日志，.tex 纯文本可直接 grep/diff 并喂 AI 知识库；自建 PDF 需数 GB 的 TeX Live 且官方专有字体不开源（自动回退替代字体），当文本库用不必编译。（只记录）
 - [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) — 把 $5 ESP32-S3 的 Wi-Fi 射频当 SDR 跑软件 LTE：无 modem 芯片、无实体 SIM（SoftSIM），真 IP＋UDP/TCP socket，附纯接收小区扫描器；10MHz 可用、20MHz 实验，发射在授权频段仅限实验室。（只记录）
 - [justler/smoker-pid-pico](https://github.com/justler/smoker-pid-pico) — 第三方个人项目（2026-12-21 新建，0 star）：Pico 2 W 电熏炉 PID 温控（MicroPython），PT1000+MAX31865 三线制、SSR 时间比例输出、继电自整定、OLED+Web UI、多段升温程序与分层安全切断（超温/传感器故障锁存、看门狗、复位默认关断）；控制逻辑经 PC 仿真单测，硬件驱动未上实机。（只记录）
 - [KINGSTON-115/llm-pid-tuner](https://github.com/KINGSTON-115/llm-pid-tuner) — 第三方开源 LLM 自动 PID 调参工具（中文，MIT，桌面版 v2.7.0）：温控仿真逐轮验证、串口接 Arduino/ESP32 等控制板、MATLAB/Simulink，支持增量式 PID/前馈/LADRC 与抗扰复验，附独立 pid-tuning Agent Skill；实机调参须值守并保留独立限温与物理断电。（只记录）
