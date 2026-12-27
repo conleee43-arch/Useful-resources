@@ -3,9 +3,9 @@
 整理时间：2026-12-07，2026-12-27 更新。来源：`~/MEMORY.md`、`~/memory/people/`（作者页与索引）、`~/memory/2026-*.md`（每日日志）。按功能分 12 类，每类内按仓库链接字母序排列；只收录文件里明确写出 `作者/仓库名` 的条目。每条附一句话功能概述（中文）与状态：只记录 / 已安装 / 更新监控中。
 口径：以 MEMORY.md 里带“实核 ★”的条目为准的是正式记录；其余条目来自人物页/日志里留下的痕迹，个别仅问过功能、未正式收录的已剔除（playwright-mcp、copper-kicad-mcp、google-one-tools 三个）。
 
-共 89 个第三方记录仓库。
+共 90 个第三方记录仓库。
 
-分类目录：嵌入式开发与调试（12）、ADC、传感器与硬件驱动（9）、EDA、CAD 与仿真（13）、AI 编程技能与工程方法（20）、MCP 服务器（数据与仪器）（7）、逆向工程（6）、信息获取与网络（5）、文档与数据处理（2）、界面、主题与设计（4）、学习与参考（2）、绕过与风险类（6）、其他（3）。
+分类目录：嵌入式开发与调试（12）、ADC、传感器与硬件驱动（9）、EDA、CAD 与仿真（13）、AI 编程技能与工程方法（20）、MCP 服务器（数据与仪器）（7）、逆向工程（6）、信息获取与网络（5）、文档与数据处理（2）、界面、主题与设计（4）、学习与参考（2）、绕过与风险类（6）、其他（4）。
 
 ## 嵌入式开发与调试（12）
 
@@ -126,8 +126,9 @@
 - [iliaoke/AntiGravity-Unlocked](https://github.com/iliaoke/AntiGravity-Unlocked) — 跨平台 Google Antigravity 全客户端地区限制解锁工具（桌面端、agy CLI、VS Code 扩展、Remote SSH/WSL2），通过修改本地客户端实现；绕过地区限制类，只记录不安装不使用。（只记录）
 - [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) — 越狱提示词合集样本库（仅结构与防御分析，不全文翻译、不产出可用版本、不安装）。（只记录）
 
-## 其他（3）
+## 其他（4）
 
+- [eclipse-mosquitto/mosquitto](https://github.com/eclipse-mosquitto/mosquitto) — Eclipse 官方 MQTT broker（C，MQTT 5.0/3.1.1/3.1，EPL-2.0/EDL-1.0 双许可）：TLS/ACL/dynamic security/持久化/bridge 齐，单节点无集群、无规则引擎；轻量到树莓派可常驻，ESP32 RTD 阶段二自建或本地汇聚转云的首选，替代自建 EMQX。（只记录）
 - [HeyPuter/everything](https://github.com/HeyPuter/everything) — 从零重建并开源全世界软件的工程（HeyPuter 的 everything 项目）。（只记录）
 - [openremote/core](https://github.com/openremote/core) — 100% 开源的物联网平台。（只记录）
 - [storytold/craft-anything](https://github.com/storytold/craft-anything) — ArtCraft 的开源"净室"重建引擎。（只记录）
