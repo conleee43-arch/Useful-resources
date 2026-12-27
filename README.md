@@ -126,8 +126,9 @@
 - [iliaoke/AntiGravity-Unlocked](https://github.com/iliaoke/AntiGravity-Unlocked) — 跨平台 Google Antigravity 全客户端地区限制解锁工具（桌面端、agy CLI、VS Code 扩展、Remote SSH/WSL2），通过修改本地客户端实现；绕过地区限制类，只记录不安装不使用。（只记录）
 - [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) — 越狱提示词合集样本库（仅结构与防御分析，不全文翻译、不产出可用版本、不安装）。（只记录）
 
-## 其他（4）
+## 其他（5）
 
+- [BAAI-Brain-Inspired-Group/braintoken](https://github.com/BAAI-Brain-Inspired-Group/braintoken) — 神经信号离散 tokenizer（智源 BAAI 的 BrainMU 1.0 前端）：统一架构把人/猴/鼠八种模态（EEG/iEEG/MEG/fNIRS/fMRI/spike/钙成像/行为）编码为 8 码本×4096 的离散 token，24 层 Transformer 编解码，四模型 650M~785M 参数、权重在 Hugging Face，Apache-2.0；系统评测与技术报告未出，属预发布。（只记录）
 - [eclipse-mosquitto/mosquitto](https://github.com/eclipse-mosquitto/mosquitto) — Eclipse 官方 MQTT broker（C，MQTT 5.0/3.1.1/3.1，EPL-2.0/EDL-1.0 双许可）：TLS/ACL/dynamic security/持久化/bridge 齐，单节点无集群、无规则引擎；轻量到树莓派可常驻，ESP32 RTD 阶段二自建或本地汇聚转云的首选，替代自建 EMQX。（只记录）
 - [HeyPuter/everything](https://github.com/HeyPuter/everything) — 从零重建并开源全世界软件的工程（HeyPuter 的 everything 项目）。（只记录）
 - [openremote/core](https://github.com/openremote/core) — 100% 开源的物联网平台。（只记录）
