@@ -23,7 +23,7 @@
 - [wdcjx/Embedded-programming](https://github.com/wdcjx/Embedded-programming) — 给 AI Agent 用的 STM32 开发 skill（embed）：三层防线（SKILL.md＋references＋validator），LH32M0G3XX skill 的范本。（只记录）
 - [zhinkgit/embeddedskills](https://github.com/zhinkgit/embeddedskills) — 嵌入式开发与调试技能合集（Claude Code/Copilot/Trae 等）：装好后 AI 可直接操作编译器、调试器与通信总线，从代码生成到硬件验证全流程自动化。（只记录）
 
-## ADC、传感器与硬件驱动（10）
+## ADC、传感器与硬件驱动（11）
 
 - [boukabache/ACCURATE2_EvalBoard](https://github.com/boukabache/ACCURATE2_EvalBoard) — CERN 开源的飞安（fA）级微电流测量评估板。（只记录）
 - [chrismolony/stm32-ads1118](https://github.com/chrismolony/stm32-ads1118) — STM32F103 + Keil 的 ADS1118 热电偶驱动，ADS1118 嵌入式 C 首选参考。（只记录）
@@ -34,6 +34,7 @@
 - [RobTillaart/ADS1X15](https://github.com/RobTillaart/ADS1X15) — Arduino 的 ADS1115/ADS1015 库，Arduino 首选。（只记录）
 - [Thegradlew-official/ekagra](https://github.com/Thegradlew-official/ekagra) — 开源 3D 打印 EEG 头环＋专注力训练游戏（面向学生）：ESP32-S3＋BioAmp EXG Pill 单通道 250SPS、自建 Wi-Fi 供手机浏览器 App（1–45Hz 滤波＋FFT 频段功率＋log(β/(θ+α)) 专注分），含 11 件 STL/Blender CAD、Arduino 固件、16 页手册与 Python 离线分析包，MIT；单通道凝胶电极、非医疗器件，专注分仅相对基线。（只记录）
 - [timothyjager/JBC-Soldering-Controller](https://github.com/timothyjager/JBC-Soldering-Controller) — 用 ADS1118 做热电偶闭环的 DIY JBC 烙铁焊台。（只记录）
+- [upsidedownlabs/BioAmp-EXG-Pill](https://github.com/upsidedownlabs/BioAmp-EXG-Pill) — Upside Down Labs 开源单通道生物电位模拟前端小板（EEG/ECG/EMG，ekagra 头环所用采集模块）：差分放大＋带通滤波模拟输出，仓内含 schematic.pdf、完整 KiCad 原理图/PCB 工程、BOM、Fritzing 接线图与 Arduino 示例；软件 MIT、硬件 CERN-OHL-S v2（强互惠，改版分发须开源）。（只记录）
 - [wollewald/ADS1115_WE](https://github.com/wollewald/ADS1115_WE) — Arduino 的 ADS1115 库，RobTillaart 的备选。（只记录）
 
 ## EDA、CAD 与仿真（13）
