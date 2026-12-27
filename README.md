@@ -3,11 +3,11 @@
 整理时间：2026-12-07，2026-12-27 更新。来源：`~/MEMORY.md`、`~/memory/people/`（作者页与索引）、`~/memory/2026-*.md`（每日日志）。按功能分 12 类，每类内按仓库链接字母序排列；只收录文件里明确写出 `作者/仓库名` 的条目。每条附一句话功能概述（中文）与状态：只记录 / 已安装 / 更新监控中。
 口径：以 MEMORY.md 里带“实核 ★”的条目为准的是正式记录；其余条目来自人物页/日志里留下的痕迹，个别仅问过功能、未正式收录的已剔除（playwright-mcp、copper-kicad-mcp、google-one-tools 三个）。
 
-共 90 个第三方记录仓库。
+共 93 个第三方记录仓库。
 
 分类目录：嵌入式开发与调试（12）、ADC、传感器与硬件驱动（9）、EDA、CAD 与仿真（13）、AI 编程技能与工程方法（20）、MCP 服务器（数据与仪器）（7）、逆向工程（6）、信息获取与网络（5）、文档与数据处理（2）、界面、主题与设计（4）、学习与参考（2）、绕过与风险类（6）、其他（4）。
 
-## 嵌入式开发与调试（12）
+## 嵌入式开发与调试（13）
 
 - [Adancurusul/embedded-debugger-mcp](https://github.com/Adancurusul/embedded-debugger-mcp) — 以 probe-rs/OpenOCD 调试 MCU 的 MCP 服务器（源码级故障定位、寄存器解码），jlink-mcp 的备选路线。（只记录）
 - [Adancurusul/serial-mcp-server](https://github.com/Adancurusul/serial-mcp-server) — Rust 写的串口/UART MCP 服务器与 CLI，带 JSON 宏自动化与 agent 技能，可做可重复的定时串口流程。（只记录）
@@ -19,6 +19,7 @@
 - [justler/smoker-pid-pico](https://github.com/justler/smoker-pid-pico) — 第三方个人项目（2026-12-21 新建，0 star）：Pico 2 W 电熏炉 PID 温控（MicroPython），PT1000+MAX31865 三线制、SSR 时间比例输出、继电自整定、OLED+Web UI、多段升温程序与分层安全切断（超温/传感器故障锁存、看门狗、复位默认关断）；控制逻辑经 PC 仿真单测，硬件驱动未上实机。（只记录）
 - [KINGSTON-115/llm-pid-tuner](https://github.com/KINGSTON-115/llm-pid-tuner) — 第三方开源 LLM 自动 PID 调参工具（中文，MIT，桌面版 v2.7.0）：温控仿真逐轮验证、串口接 Arduino/ESP32 等控制板、MATLAB/Simulink，支持增量式 PID/前馈/LADRC 与抗扰复验，附独立 pid-tuning Agent Skill；实机调参须值守并保留独立限温与物理断电。（只记录）
 - [Klievan/jlink-mcp](https://github.com/Klievan/jlink-mcp) — J-Link 调试 MCP 服务器（48 个工具：烧录、断点、GDB、RTT、读故障寄存器、CMSIS-SVD 解码）。（只记录）
+- [openai/openai-live-esp32](https://github.com/openai/openai-live-esp32) — OpenAI 官方实验仓（明确非正式支持）：ESP32-S3（双核＋PSRAM）上跑 Live API 语音助手的可移植 C 协议库＋ESP-IDF WebRTC/Opus 适配层，24kHz PCM 回调、可选 H.264 摄像头与函数工具、后端委托 Responses＋联网搜索；附 Waveshare AMOLED/M5Stack CoreS3/StackChan/Sonatino 等整机示例（默认中日字幕），Apache-2.0；示例固件把 API key 与 Wi-Fi 凭据嵌进 Flash，非生产级凭据方案。（只记录）
 - [wdcjx/Embedded-programming](https://github.com/wdcjx/Embedded-programming) — 给 AI Agent 用的 STM32 开发 skill（embed）：三层防线（SKILL.md＋references＋validator），LH32M0G3XX skill 的范本。（只记录）
 - [zhinkgit/embeddedskills](https://github.com/zhinkgit/embeddedskills) — 嵌入式开发与调试技能合集（Claude Code/Copilot/Trae 等）：装好后 AI 可直接操作编译器、调试器与通信总线，从代码生成到硬件验证全流程自动化。（只记录）
 
