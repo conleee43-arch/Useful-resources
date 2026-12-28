@@ -3,12 +3,13 @@
 整理时间：2026-12-07，2026-12-28 更新。来源：`~/MEMORY.md`、`~/memory/people/`（作者页与索引）、`~/memory/2026-*.md`（每日日志）。按功能分 12 类，每类内按仓库链接字母序排列；只收录文件里明确写出 `作者/仓库名` 的条目。每条附一句话功能概述（中文）与状态：只记录 / 已安装 / 更新监控中。
 口径：以 MEMORY.md 里带“实核 ★”的条目为准的是正式记录；其余条目来自人物页/日志里留下的痕迹，个别仅问过功能、未正式收录的已剔除（playwright-mcp、copper-kicad-mcp、google-one-tools 三个）。
 
-共 95 个第三方记录仓库。
+共 96 个第三方记录仓库。
 
-分类目录：嵌入式开发与调试（13）、ADC、传感器与硬件驱动（12）、EDA、CAD 与仿真（13）、AI 编程技能与工程方法（20）、MCP 服务器（数据与仪器）（7）、逆向工程（6）、信息获取与网络（5）、文档与数据处理（2）、界面、主题与设计（4）、学习与参考（2）、绕过与风险类（6）、其他（5）。
+分类目录：嵌入式开发与调试（14）、ADC、传感器与硬件驱动（12）、EDA、CAD 与仿真（13）、AI 编程技能与工程方法（20）、MCP 服务器（数据与仪器）（7）、逆向工程（6）、信息获取与网络（5）、文档与数据处理（2）、界面、主题与设计（4）、学习与参考（2）、绕过与风险类（6）、其他（5）。
 
-## 嵌入式开发与调试（13）
+## 嵌入式开发与调试（14）
 
+- [acados/acados](https://github.com/acados/acados) — 第三方开源（BSD-2-Clause，C 核心）：面向实时嵌入式的非线性最优控制 / NMPC / MHE 求解器，Python/MATLAB/Octave 接口用 CasADi 符号建模并生成 C 求解代码，SQP＋HPIPM QP、多重打靶、DAE 与解灵敏度计算，机器人/自动驾驶/能源系统在用；注意建模与代码生成在 PC 上、生成代码才上目标，典型目标是 Cortex-A/R 或高端 MCU，LH32M0G314（M0+ 无 FPU、RAM 小）不能默认装得下跑得动，需裁剪实测。（只记录）
 - [Adancurusul/embedded-debugger-mcp](https://github.com/Adancurusul/embedded-debugger-mcp) — 以 probe-rs/OpenOCD 调试 MCU 的 MCP 服务器（源码级故障定位、寄存器解码），jlink-mcp 的备选路线。（只记录）
 - [Adancurusul/serial-mcp-server](https://github.com/Adancurusul/serial-mcp-server) — Rust 写的串口/UART MCP 服务器与 CLI，带 JSON 宏自动化与 agent 技能，可做可重复的定时串口流程。（只记录）
 - [analogdevicesinc/ltspice-reference](https://github.com/analogdevicesinc/ltspice-reference) — Analog Devices 官方 LTspice 参考文档仓库；官方 MCP 服务器 ltspice-mcp-bridge.exe 随 LTspice 26.1+ 内置（Tools > Configure Third-Party AI Assistants 配置），操作打开的原理图跑仿真读结果，非 GitHub 发布。（只记录）
