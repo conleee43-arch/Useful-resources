@@ -1,11 +1,11 @@
 # 记录仓库
 
-整理时间：2026-12-07，2026-12-27 更新。来源：`~/MEMORY.md`、`~/memory/people/`（作者页与索引）、`~/memory/2026-*.md`（每日日志）。按功能分 12 类，每类内按仓库链接字母序排列；只收录文件里明确写出 `作者/仓库名` 的条目。每条附一句话功能概述（中文）与状态：只记录 / 已安装 / 更新监控中。
+整理时间：2026-12-07，2026-12-28 更新。来源：`~/MEMORY.md`、`~/memory/people/`（作者页与索引）、`~/memory/2026-*.md`（每日日志）。按功能分 12 类，每类内按仓库链接字母序排列；只收录文件里明确写出 `作者/仓库名` 的条目。每条附一句话功能概述（中文）与状态：只记录 / 已安装 / 更新监控中。
 口径：以 MEMORY.md 里带“实核 ★”的条目为准的是正式记录；其余条目来自人物页/日志里留下的痕迹，个别仅问过功能、未正式收录的已剔除（playwright-mcp、copper-kicad-mcp、google-one-tools 三个）。
 
-共 93 个第三方记录仓库。
+共 95 个第三方记录仓库。
 
-分类目录：嵌入式开发与调试（12）、ADC、传感器与硬件驱动（9）、EDA、CAD 与仿真（13）、AI 编程技能与工程方法（20）、MCP 服务器（数据与仪器）（7）、逆向工程（6）、信息获取与网络（5）、文档与数据处理（2）、界面、主题与设计（4）、学习与参考（2）、绕过与风险类（6）、其他（4）。
+分类目录：嵌入式开发与调试（13）、ADC、传感器与硬件驱动（12）、EDA、CAD 与仿真（13）、AI 编程技能与工程方法（20）、MCP 服务器（数据与仪器）（7）、逆向工程（6）、信息获取与网络（5）、文档与数据处理（2）、界面、主题与设计（4）、学习与参考（2）、绕过与风险类（6）、其他（5）。
 
 ## 嵌入式开发与调试（13）
 
@@ -23,7 +23,7 @@
 - [wdcjx/Embedded-programming](https://github.com/wdcjx/Embedded-programming) — 给 AI Agent 用的 STM32 开发 skill（embed）：三层防线（SKILL.md＋references＋validator），LH32M0G3XX skill 的范本。（只记录）
 - [zhinkgit/embeddedskills](https://github.com/zhinkgit/embeddedskills) — 嵌入式开发与调试技能合集（Claude Code/Copilot/Trae 等）：装好后 AI 可直接操作编译器、调试器与通信总线，从代码生成到硬件验证全流程自动化。（只记录）
 
-## ADC、传感器与硬件驱动（11）
+## ADC、传感器与硬件驱动（12）
 
 - [boukabache/ACCURATE2_EvalBoard](https://github.com/boukabache/ACCURATE2_EvalBoard) — CERN 开源的飞安（fA）级微电流测量评估板。（只记录）
 - [chrismolony/stm32-ads1118](https://github.com/chrismolony/stm32-ads1118) — STM32F103 + Keil 的 ADS1118 热电偶驱动，ADS1118 嵌入式 C 首选参考。（只记录）
@@ -31,6 +31,7 @@
 - [libdriver/ads1115](https://github.com/libdriver/ads1115) — ADS1115 的 C 驱动库（libdriver 系列）。（只记录）
 - [libdriver/ads1118](https://github.com/libdriver/ads1118) — ADS1118 的 C 驱动库（libdriver 系列），嵌入式 C 首选。（只记录）
 - [Molorius/esp32-ads1115](https://github.com/Molorius/esp32-ads1115) — 小型 ESP-IDF ADS1115 组件，仅作起点参考。（只记录）
+- [neuropsychology/NeuroKit](https://github.com/neuropsychology/NeuroKit) — 第三方（学术社区，非厂商官方）Python 神经生理信号处理工具箱 NeuroKit2（MIT，约 2.5k star，最新版 v0.3.0）：ECG/EEG/EMG/EOG/EDA/PPG/RSP 的滤波、波峰检测、特征提取与 HRV 分析，附信号模拟与复杂度/统计模块；可作 LHE7909 上位机侧 ECG/EEG 数据的离线分析与算法验证参考（输入为已采集序列，不含硬件驱动）。（只记录）
 - [RobTillaart/ADS1X15](https://github.com/RobTillaart/ADS1X15) — Arduino 的 ADS1115/ADS1015 库，Arduino 首选。（只记录）
 - [Thegradlew-official/ekagra](https://github.com/Thegradlew-official/ekagra) — 开源 3D 打印 EEG 头环＋专注力训练游戏（面向学生）：ESP32-S3＋BioAmp EXG Pill 单通道 250SPS、自建 Wi-Fi 供手机浏览器 App（1–45Hz 滤波＋FFT 频段功率＋log(β/(θ+α)) 专注分），含 11 件 STL/Blender CAD、Arduino 固件、16 页手册与 Python 离线分析包，MIT；单通道凝胶电极、非医疗器件，专注分仅相对基线。（只记录）
 - [timothyjager/JBC-Soldering-Controller](https://github.com/timothyjager/JBC-Soldering-Controller) — 用 ADS1118 做热电偶闭环的 DIY JBC 烙铁焊台。（只记录）
