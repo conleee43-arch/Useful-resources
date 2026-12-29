@@ -1,11 +1,11 @@
 # 记录仓库
 
-整理时间：2026-12-07，2026-12-28 更新。来源：`~/MEMORY.md`、`~/memory/people/`（作者页与索引）、`~/memory/2026-*.md`（每日日志）。按功能分 12 类，每类内按仓库链接字母序排列；只收录文件里明确写出 `作者/仓库名` 的条目。每条附一句话功能概述（中文）与状态：只记录 / 已安装 / 更新监控中。
+整理时间：2026-12-07，2026-12-29 更新。来源：`~/MEMORY.md`、`~/memory/people/`（作者页与索引）、`~/memory/2026-*.md`（每日日志）。按功能分 12 类，每类内按仓库链接字母序排列；只收录文件里明确写出 `作者/仓库名` 的条目。每条附一句话功能概述（中文）与状态：只记录 / 已安装 / 更新监控中。
 口径：以 MEMORY.md 里带“实核 ★”的条目为准的是正式记录；其余条目来自人物页/日志里留下的痕迹，个别仅问过功能、未正式收录的已剔除（playwright-mcp、copper-kicad-mcp、google-one-tools 三个）。
 
-共 97 个第三方记录仓库。
+共 98 个第三方记录仓库。
 
-分类目录：嵌入式开发与调试（14）、ADC、传感器与硬件驱动（13）、EDA、CAD 与仿真（13）、AI 编程技能与工程方法（20）、MCP 服务器（数据与仪器）（7）、逆向工程（6）、信息获取与网络（5）、文档与数据处理（2）、界面、主题与设计（4）、学习与参考（2）、绕过与风险类（6）、其他（5）。
+分类目录：嵌入式开发与调试（14）、ADC、传感器与硬件驱动（13）、EDA、CAD 与仿真（13）、AI 编程技能与工程方法（21）、MCP 服务器（数据与仪器）（7）、逆向工程（6）、信息获取与网络（5）、文档与数据处理（2）、界面、主题与设计（4）、学习与参考（2）、绕过与风险类（6）、其他（5）。
 
 ## 嵌入式开发与调试（14）
 
@@ -56,7 +56,7 @@
 - [zhoushoujianwork/easyeda-agent](https://github.com/zhoushoujianwork/easyeda-agent) — 嘉立创 EasyEDA 的 MCP agent（12 个受控工具，不暴露任意 JS 执行）。（更新监控中）
 - [zrecore/kicad-em-fdtd](https://github.com/zrecore/kicad-em-fdtd) — KiCad 的 3D FDTD 电磁仿真插件（Vulkan GPU）：板级场仿真出 S11 与场分布动画，带芯片天线 keepout 检查；macOS 原型阶段，Windows 未就绪。（更新监控中）
 
-## AI 编程技能与工程方法（20）
+## AI 编程技能与工程方法（21）
 
 - [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) — 435 个生产级 agent skill 大全集（工程/产品/营销/合规/财务/C 级顾问），824 个纯标准库 Python CLI 工具，同一份源适配 Claude Code、Codex、Gemini CLI、Cursor、Antigravity 等 13 个宿主，带 VERIFIED.md 加载测试结果。（只记录）
 - [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) — 跨工具的 AI 编程 agent 记忆层：把 20 多种编程工具的会话统一成 trace 存本地 JSONL，再提炼工作流与纠正经验。（只记录）
@@ -72,6 +72,7 @@
 - [microsoft/skill-recorder](https://github.com/microsoft/skill-recorder) — 桌面应用：录制屏幕上的工作过程，用 GitHub Copilot SDK 还原成意图＋步骤，生成可复用的 Skill 或 Automation。（只记录）
 - [MissingPaw/mplot](https://github.com/MissingPaw/mplot) — 学术绘图工作流两件套：显式调用才激活的 Agent Skill（一图一文件夹、settings.json 单真源、脚本零外部导入可复现）＋零依赖本地浏览器编辑器 mplot Studio（点选改参、拖拽图例/标注、灰度打印检查、16 套学术色板）；只管绘图不碰数据。仓库很新、无测试，Windows 安装走 bash 且 Antigravity skill 目录需手工指定。（只记录）
 - [N-tongxue/norman-skill](https://github.com/N-tongxue/norman-skill) — 读论文的 AI agent 技能，按 SKILL.md 工作流精读学术论文。（只记录）
+- [NeuroAIHub/awesome_cognitive_and_neuroscience_skills](https://github.com/NeuroAIHub/awesome_cognitive_and_neuroscience_skills) — 第三方认知科学/神经科学 agent skills 合集（MIT，53 star，Claude Code 插件形态，50 个 skill / 16 类）：含 EEG/ERP 四件（erp-analysis、eeg-paradigm-designer、eeg-preprocessing-pipeline-guide、mne-python-guide）及 fMRI、认知建模、统计可视化等；README 明示全部由 AI 从论文生成、未经领域专家逐一核实，参数与引用须自行验证。偏学术多通道研究流程，单通道爱好者实验仅作方法参考。（只记录）
 - [relai-ai/agent-eval-loop](https://github.com/relai-ai/agent-eval-loop) — RELAI 出品的 agent 评估闭环插件（Claude Code/Codex）：从 traces、代码与已合并 PR 构建 eval，先校验并冻结 eval 本身，再打分并在分支上改进 instruction/skill，只保留超出运行噪声的改进；附 MergeReady-Bench 论文，跑 eval 需 Docker/Podman。（只记录）
 - [unclebob/ub-mode](https://github.com/unclebob/ub-mode) — Robert C. Martin 的 agent skill：强制纪律化软件工程，配确定性质量门禁工具链。（只记录）
 - [vercel-labs/skills](https://github.com/vercel-labs/skills) — 开放 agent skills 生态的官方 CLI（npx skills）：从 git 仓/URL/本地路径安装 skill、skills.sh 搜索、lockfile 锁定与恢复、更新检查，支持 Claude Code、Codex、Cursor 等 78 个宿主。（已安装）
