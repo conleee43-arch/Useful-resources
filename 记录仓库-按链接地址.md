@@ -3,9 +3,9 @@
 整理时间：2026-12-07，2027-01-01 更新。来源：`~/MEMORY.md`、`~/memory/people/`（作者页与索引）、`~/memory/2026-*.md`（每日日志）。按功能分 12 类，每类内按仓库链接字母序排列；只收录文件里明确写出 `作者/仓库名` 的条目。每条附一句话功能概述（中文）与状态：只记录 / 已安装 / 更新监控中。
 口径：以 MEMORY.md 里带“实核 ★”的条目为准的是正式记录；其余条目来自人物页/日志里留下的痕迹，个别仅问过功能、未正式收录的已剔除（playwright-mcp、copper-kicad-mcp、google-one-tools 三个）。
 
-共 102 个第三方记录仓库。
+共 103 个第三方记录仓库。
 
-分类目录：嵌入式开发与调试（14）、ADC、传感器与硬件驱动（13）、EDA、CAD 与仿真（14）、AI 编程技能与工程方法（23）、MCP 服务器（数据与仪器）（7）、逆向工程（6）、信息获取与网络（6）、文档与数据处理（2）、界面、主题与设计（4）、学习与参考（2）、绕过与风险类（6）、其他（5）。
+分类目录：嵌入式开发与调试（14）、ADC、传感器与硬件驱动（13）、EDA、CAD 与仿真（14）、AI 编程技能与工程方法（24）、MCP 服务器（数据与仪器）（7）、逆向工程（6）、信息获取与网络（6）、文档与数据处理（2）、界面、主题与设计（4）、学习与参考（2）、绕过与风险类（6）、其他（5）。
 
 ## 嵌入式开发与调试（14）
 
@@ -57,12 +57,13 @@
 - [zhoushoujianwork/easyeda-agent](https://github.com/zhoushoujianwork/easyeda-agent) — 嘉立创 EasyEDA 的 MCP agent（12 个受控工具，不暴露任意 JS 执行）。（更新监控中）
 - [zrecore/kicad-em-fdtd](https://github.com/zrecore/kicad-em-fdtd) — KiCad 的 3D FDTD 电磁仿真插件（Vulkan GPU）：板级场仿真出 S11 与场分布动画，带芯片天线 keepout 检查；macOS 原型阶段，Windows 未就绪。（更新监控中）
 
-## AI 编程技能与工程方法（23）
+## AI 编程技能与工程方法（24）
 
 - [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) — 435 个生产级 agent skill 大全集（工程/产品/营销/合规/财务/C 级顾问），824 个纯标准库 Python CLI 工具，同一份源适配 Claude Code、Codex、Gemini CLI、Cursor、Antigravity 等 13 个宿主，带 VERIFIED.md 加载测试结果。（只记录）
 - [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) — 跨工具的 AI 编程 agent 记忆层：把 20 多种编程工具的会话统一成 trace 存本地 JSONL，再提炼工作流与纠正经验。（只记录）
 - [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) — 给 AI 编程 agent 用的预索引代码知识图谱（符号/调用边/引用，本地建图，MCP + CLI）。（只记录）
 - [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack) — Cursor 官方插件仓；重点是 poteto 的 pstack 技能包：poteto-mode 路由 22 个 playbook＋约 35 个功能 skill＋24 条工程原则，verification 先行、多模型评审面板，方法层可借鉴到 Antigravity。（只记录）
+- [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) — 第三方性能剖析与代码优化器（MIT/Apache-2.0，Rust 核心，约 8.8k star）：给它一条常跑的命令，它剖析时间/内存去向，在项目副本里试改并与原版及未改动对照组重复对比运行时、内存与输出一致性，选中补丁在全新副本复测确认后才给 diff 供人工 apply（可 undo），带 15 个 MCP 工具与 5 个 skill；只测 PC 墙钟时间、测不了 MCU 周期与中断延迟，适合上位机/仿真脚本的性能验证，且会以用户权限反复执行命令，只跑可信命令与可丢弃数据。（只记录）
 - [etodanik/deslop](https://github.com/etodanik/deslop) — 去除 agent 文稿 LLM 文风指纹的 Claude skill（定体裁→扫描→改写→复核，一遍即可）。（已安装）
 - [gemini-cli-extensions/conductor](https://github.com/gemini-cli-extensions/conductor) — Google 官方的规格驱动开发插件：Context → Spec & Plan → Implement，每个功能一个 track（spec.md＋plan.md）。（只记录）
 - [google-gemini/demolab](https://github.com/google-gemini/demolab) — Gemini 团队官方 skill 包，只有 deep-research 与 gemini-frontend-design 两个 skill；值得看的是"一次发布、全宿主通吃"的分发方式。（只记录）
