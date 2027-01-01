@@ -3,9 +3,9 @@
 整理时间：2026-12-07，2027-01-01 更新。来源：`~/MEMORY.md`、`~/memory/people/`（作者页与索引）、`~/memory/2026-*.md`（每日日志）。按功能分 12 类，每类内按仓库链接字母序排列；只收录文件里明确写出 `作者/仓库名` 的条目。每条附一句话功能概述（中文）与状态：只记录 / 已安装 / 更新监控中。
 口径：以 MEMORY.md 里带“实核 ★”的条目为准的是正式记录；其余条目来自人物页/日志里留下的痕迹，个别仅问过功能、未正式收录的已剔除（playwright-mcp、copper-kicad-mcp、google-one-tools 三个）。
 
-共 101 个第三方记录仓库。
+共 102 个第三方记录仓库。
 
-分类目录：嵌入式开发与调试（14）、ADC、传感器与硬件驱动（13）、EDA、CAD 与仿真（14）、AI 编程技能与工程方法（23）、MCP 服务器（数据与仪器）（7）、逆向工程（6）、信息获取与网络（5）、文档与数据处理（2）、界面、主题与设计（4）、学习与参考（2）、绕过与风险类（6）、其他（5）。
+分类目录：嵌入式开发与调试（14）、ADC、传感器与硬件驱动（13）、EDA、CAD 与仿真（14）、AI 编程技能与工程方法（23）、MCP 服务器（数据与仪器）（7）、逆向工程（6）、信息获取与网络（6）、文档与数据处理（2）、界面、主题与设计（4）、学习与参考（2）、绕过与风险类（6）、其他（5）。
 
 ## 嵌入式开发与调试（14）
 
@@ -102,12 +102,13 @@
 - [WerWolv/ImHex](https://github.com/WerWolv/ImHex) — 带 Pattern Language 的十六进制编辑器，固件镜像/Flash 转储/协议抓包的字节流分析；无 MCP 接口。（只记录）
 - [zodiacon/TotalPE2](https://github.com/zodiacon/TotalPE2) — PE/ELF 文件查看器，Ghidra 的轻量补充。（只记录）
 
-## 信息获取与网络（5）
+## 信息获取与网络（6）
 
 - [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) — Python 抓取框架＋自带 MCP 服务器与 Agent Skill，招牌是自适应元素追踪；绕 Cloudflare 类能力只讲风险、不给用法。（只记录）
 - [egc112/OpenWRT-egc-add-on](https://github.com/egc112/OpenWRT-egc-add-on) — OpenWrt 路由器附加脚本合集：WireGuard/OpenVPN 开关伴侣与故障切换看门狗、策略路由（PBR）、防 DNS/WAN 泄漏、OpenVPN 用户名密码与混淆、LuCI 版 WireGuard 搭建指南。（只记录）
 - [erick-hj010/vpngate-auto-sub](https://github.com/erick-hj010/vpngate-auto-sub) — 技能包（vpngate-home）：把 VPN Gate 公开志愿者节点做成日韩家宽出口的 Mihomo 订阅，JP+KR 双池筛选/测活/自动换班/保鲜，五种形态（机场合并/境外网关/海外直连/Cloudflare Worker 前置/Docker 网关）；需 Mihomo ≥1.19.34，志愿者节点不可信、重要账号勿走。（只记录）
 - [kgmkm/muse-grok-x-search](https://github.com/kgmkm/muse-grok-x-search) — 给 Muse 补 X（Twitter）搜索的 skill：借道本机 Grok Build CLI 的 x_search，需 SuperGrok/X Premium 或 XAI_API_KEY。（只记录）
+- [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) — 第三方社交搜索 agent skill（MIT，Python，约 89k star）：并行搜最近 30 天 Reddit/X/YouTube/TikTok/HN/Polymarket/GitHub/arXiv 等 15+ 英文来源，按点赞/播放/赔率等互动量打分并综合成简报，Reddit/HN/Polymarket/GitHub 零配置免费，其余需自备 API key 或第三方抓取服务（按量付费）；与 Keenable 信息源重叠、增量在多源编排与打分，不覆盖淘宝/闲鱼/立创/B站/知乎等中文市场信号，互动量不等于事实，且其浏览器 cookie 提取路线涉及登录凭据、不要开启。（只记录）
 - [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) — 给 AI agent 用的全网只读 CLI（X、Reddit、YouTube、GitHub、B站、小红书、V2EX、雪球等），零 API 费。（已安装）
 
 ## 文档与数据处理（2）
